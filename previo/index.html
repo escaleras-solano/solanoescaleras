@@ -532,6 +532,9 @@ h1{font-size:clamp(1.6rem,2.9vw,2.3rem)}
 .med-cell .k{font-size:.78rem;color:var(--muted);text-transform:uppercase;letter-spacing:.4px}
 .med-cell .v{font-size:1.45rem;font-weight:700;line-height:1.2}
 .med-cell.star{background:var(--surface-yellow);border-color:var(--yellow-border)}
+.med-foto{text-align:center;margin-bottom:6px}
+.med-foto img{height:170px;max-width:100%;object-fit:contain}
+.med-foto .cap{font-size:.82rem;color:var(--muted);margin-top:2px;min-height:1.2em}
 </style>
 <section id="tabla-medidas"><div class="wrap">
   <div class="kicker">Medidas generales</div>
@@ -539,6 +542,7 @@ h1{font-size:clamp(1.6rem,2.9vw,2.3rem)}
   <p class="sub">Elige la altura de plataforma y ve al instante las medidas exactas de ese modelo, incluida la <strong>altura a alcanzar</strong>: la plataforma más 1.70 m, la altura aproximada de una persona trabajando sobre la escalera.</p>
   <div class="med-btns" id="medBtns" aria-label="Alturas de plataforma de acero BFPR"></div>
   <div class="panel">
+    <div class="med-foto"><img id="medImg" src="https://solanoescaleras.com/img/foto-17.jpg" alt="Escalera BFPR de acero — foto del modelo seleccionado"><div class="cap" id="medCap"></div></div>
     <h3 id="medTitle">BFPR 2.00 M · 7 peldaños + tarima</h3>
     <div class="med-grid">
       <div class="med-cell"><div class="k">A · Plataforma</div><div class="v" id="medA">2.00 m</div></div>
@@ -857,8 +861,12 @@ document.addEventListener('click', function(e){
 (function(){
   var MED=[["0.75",2,"1.65","0.80","1.05"],["1.00",3,"1.80","0.80","1.20"],["1.25",4,"2.15","0.80","1.35"],["1.50",5,"2.40","0.80","1.50"],["1.75",6,"2.65","0.80","1.75"],["2.00",7,"2.90","0.80","2.00"],["2.25",8,"3.15","0.85","2.15"],["2.50",9,"3.40","0.85","2.30"],["2.75",10,"3.65","0.85","2.45"],["3.00",11,"3.90","0.85","2.60"],["3.25",12,"4.15","0.85","2.75"],["3.50",13,"4.40","1.10","2.90"],["3.75",14,"4.65","1.10","3.05"],["4.00",15,"4.90","1.10","3.20"],["4.25",16,"5.15","1.10","3.35"],["4.50",17,"5.40","1.10","3.50"],["4.75",18,"5.65","1.10","3.65"],["5.00",19,"5.90","1.20","3.85"],["5.50",21,"6.40","1.20","4.00"]];
   var btns=document.getElementById('medBtns'); if(!btns) return;
+  var FOTOS={"0.75":["foto-14","1.25"],"1.00":["foto-14","1.25"],"1.25":["foto-14",null],"1.50":["foto-15",null],"1.75":["foto-16",null],"2.00":["foto-17",null],"2.25":["foto-18","2.50"],"2.50":["foto-18",null],"2.75":["foto-18","2.50"],"3.00":["foto-19","3.25"],"3.25":["foto-19",null],"3.50":["foto-20",null],"3.75":["foto-20","3.50"],"4.00":["foto-21","4.50"],"4.25":["foto-21","4.50"],"4.50":["foto-21",null],"4.75":["foto-21","4.50"],"5.00":["foto-21","4.50"],"5.50":["foto-21","4.50"]};
   function sel(h){
     var r=null; MED.forEach(function(m){ if(m[0]===h) r=m; }); if(!r) return;
+    var f=FOTOS[r[0]]; var img=document.getElementById('medImg');
+    img.src="/img/"+f[0]+".jpg";
+    document.getElementById('medCap').textContent = f[1] ? "Fotografía de referencia: modelo de "+f[1]+" m, de la misma línea" : "";
     document.getElementById('medTitle').textContent="BFPR "+r[0]+" M · "+r[1]+" peldaños + tarima";
     document.getElementById('medA').textContent=r[0]+" m";
     document.getElementById('medB').textContent=r[2]+" m";
