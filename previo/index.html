@@ -480,7 +480,7 @@ h1{font-size:clamp(1.6rem,2.9vw,2.3rem)}
     <div class="panel" aria-label="Calculadora de altura">
       <h3>¿Qué tan alta la necesitas?</h3>
       <p>Altura de la plataforma (donde se para la persona).</p>
-      <div class="height-read"><b><span id="hVal">2.00</span> m</b><span>Alcance de trabajo aprox.<br><strong id="reachVal" style="color:var(--ink)">4.00 m</strong> (plataforma + 2 m)</span></div>
+      <div class="height-read"><b><span id="hVal">2.00</span> m</b><span>Alcance de trabajo aprox.<br><strong id="reachVal" style="color:var(--ink)">3.70 m</strong> (plataforma + 1.70 m)</span></div>
       <input type="range" id="hRange" min="0.75" max="5.5" step="0.25" value="2" aria-label="Altura de plataforma en metros">
       <div class="meter"><i id="meterFill"></i></div>
       <div style="display:flex;justify-content:space-between;font-size:.85rem;color:var(--muted);margin-top:6px"><span>0.75 m</span><span>5.50 m</span></div>
@@ -536,7 +536,7 @@ h1{font-size:clamp(1.6rem,2.9vw,2.3rem)}
 <section id="tabla-medidas"><div class="wrap">
   <div class="kicker">Medidas generales</div>
   <h2>Tabla de medidas BFPR de acero</h2>
-  <p class="sub">Elige la altura de plataforma y ve al instante las medidas exactas de ese modelo, incluida la <strong>altura a alcanzar</strong>: la plataforma más 1.50 m, la base estándar de una persona trabajando sobre la escalera.</p>
+  <p class="sub">Elige la altura de plataforma y ve al instante las medidas exactas de ese modelo, incluida la <strong>altura a alcanzar</strong>: la plataforma más 1.70 m, la altura aproximada de una persona trabajando sobre la escalera.</p>
   <div class="med-btns" id="medBtns" aria-label="Alturas de plataforma de acero BFPR"></div>
   <div class="panel">
     <h3 id="medTitle">BFPR 2.00 M · 7 peldaños + tarima</h3>
@@ -545,7 +545,7 @@ h1{font-size:clamp(1.6rem,2.9vw,2.3rem)}
       <div class="med-cell"><div class="k">B · Altura total</div><div class="v" id="medB">2.90 m</div></div>
       <div class="med-cell"><div class="k">C · Ancho de base</div><div class="v" id="medC">0.80 m</div></div>
       <div class="med-cell"><div class="k">D · Largo de base</div><div class="v" id="medD">2.00 m</div></div>
-      <div class="med-cell star"><div class="k">Altura a alcanzar</div><div class="v" id="medE">3.50 m</div></div>
+      <div class="med-cell star"><div class="k">Altura a alcanzar</div><div class="v" id="medE">3.70 m</div></div>
     </div>
     <p>Capacidad de 200 kg en toda la línea · Plataforma de 60 × 60 cm · El freno se hace a tu elección: en las ruedas delanteras o de pedal, en todas las alturas.</p>
     <button type="button" class="btn btn-wa" id="medQuote" data-linea="acero" data-model="ACERO 2.00" data-altura="2.00 m" style="width:100%">Cotizar este modelo →</button>
@@ -555,25 +555,25 @@ h1{font-size:clamp(1.6rem,2.9vw,2.3rem)}
       <table>
         <thead><tr><th>Modelo</th><th>Escalones</th><th>A · Plataforma</th><th>B · Total</th><th>C · Ancho</th><th>D · Largo</th><th>Altura a alcanzar</th></tr></thead>
         <tbody>
-          <tr><td data-l="Modelo"><strong>BFPR 0.75 M</strong></td><td data-l="Escalones">2 + T</td><td data-l="A · Plataforma">0.75 m</td><td data-l="B · Total">1.65 m</td><td data-l="C · Ancho">0.80 m</td><td data-l="D · Largo">1.05 m</td><td data-l="Altura a alcanzar"><strong>2.25 m</strong></td></tr>
-          <tr><td data-l="Modelo"><strong>BFPR 1.00 M</strong></td><td data-l="Escalones">3 + T</td><td data-l="A · Plataforma">1.00 m</td><td data-l="B · Total">1.80 m</td><td data-l="C · Ancho">0.80 m</td><td data-l="D · Largo">1.20 m</td><td data-l="Altura a alcanzar"><strong>2.50 m</strong></td></tr>
-          <tr><td data-l="Modelo"><strong>BFPR 1.25 M</strong></td><td data-l="Escalones">4 + T</td><td data-l="A · Plataforma">1.25 m</td><td data-l="B · Total">2.15 m</td><td data-l="C · Ancho">0.80 m</td><td data-l="D · Largo">1.35 m</td><td data-l="Altura a alcanzar"><strong>2.75 m</strong></td></tr>
-          <tr><td data-l="Modelo"><strong>BFPR 1.50 M</strong></td><td data-l="Escalones">5 + T</td><td data-l="A · Plataforma">1.50 m</td><td data-l="B · Total">2.40 m</td><td data-l="C · Ancho">0.80 m</td><td data-l="D · Largo">1.50 m</td><td data-l="Altura a alcanzar"><strong>3.00 m</strong></td></tr>
-          <tr><td data-l="Modelo"><strong>BFPR 1.75 M</strong></td><td data-l="Escalones">6 + T</td><td data-l="A · Plataforma">1.75 m</td><td data-l="B · Total">2.65 m</td><td data-l="C · Ancho">0.80 m</td><td data-l="D · Largo">1.75 m</td><td data-l="Altura a alcanzar"><strong>3.25 m</strong></td></tr>
-          <tr><td data-l="Modelo"><strong>BFPR 2.00 M</strong></td><td data-l="Escalones">7 + T</td><td data-l="A · Plataforma">2.00 m</td><td data-l="B · Total">2.90 m</td><td data-l="C · Ancho">0.80 m</td><td data-l="D · Largo">2.00 m</td><td data-l="Altura a alcanzar"><strong>3.50 m</strong></td></tr>
-          <tr><td data-l="Modelo"><strong>BFPR 2.25 M</strong></td><td data-l="Escalones">8 + T</td><td data-l="A · Plataforma">2.25 m</td><td data-l="B · Total">3.15 m</td><td data-l="C · Ancho">0.85 m</td><td data-l="D · Largo">2.15 m</td><td data-l="Altura a alcanzar"><strong>3.75 m</strong></td></tr>
-          <tr><td data-l="Modelo"><strong>BFPR 2.50 M</strong></td><td data-l="Escalones">9 + T</td><td data-l="A · Plataforma">2.50 m</td><td data-l="B · Total">3.40 m</td><td data-l="C · Ancho">0.85 m</td><td data-l="D · Largo">2.30 m</td><td data-l="Altura a alcanzar"><strong>4.00 m</strong></td></tr>
-          <tr><td data-l="Modelo"><strong>BFPR 2.75 M</strong></td><td data-l="Escalones">10 + T</td><td data-l="A · Plataforma">2.75 m</td><td data-l="B · Total">3.65 m</td><td data-l="C · Ancho">0.85 m</td><td data-l="D · Largo">2.45 m</td><td data-l="Altura a alcanzar"><strong>4.25 m</strong></td></tr>
-          <tr><td data-l="Modelo"><strong>BFPR 3.00 M</strong></td><td data-l="Escalones">11 + T</td><td data-l="A · Plataforma">3.00 m</td><td data-l="B · Total">3.90 m</td><td data-l="C · Ancho">0.85 m</td><td data-l="D · Largo">2.60 m</td><td data-l="Altura a alcanzar"><strong>4.50 m</strong></td></tr>
-          <tr><td data-l="Modelo"><strong>BFPR 3.25 M</strong></td><td data-l="Escalones">12 + T</td><td data-l="A · Plataforma">3.25 m</td><td data-l="B · Total">4.15 m</td><td data-l="C · Ancho">0.85 m</td><td data-l="D · Largo">2.75 m</td><td data-l="Altura a alcanzar"><strong>4.75 m</strong></td></tr>
-          <tr><td data-l="Modelo"><strong>BFPR 3.50 M</strong></td><td data-l="Escalones">13 + T</td><td data-l="A · Plataforma">3.50 m</td><td data-l="B · Total">4.40 m</td><td data-l="C · Ancho">1.10 m</td><td data-l="D · Largo">2.90 m</td><td data-l="Altura a alcanzar"><strong>5.00 m</strong></td></tr>
-          <tr><td data-l="Modelo"><strong>BFPR 3.75 M</strong></td><td data-l="Escalones">14 + T</td><td data-l="A · Plataforma">3.75 m</td><td data-l="B · Total">4.65 m</td><td data-l="C · Ancho">1.10 m</td><td data-l="D · Largo">3.05 m</td><td data-l="Altura a alcanzar"><strong>5.25 m</strong></td></tr>
-          <tr><td data-l="Modelo"><strong>BFPR 4.00 M</strong></td><td data-l="Escalones">15 + T</td><td data-l="A · Plataforma">4.00 m</td><td data-l="B · Total">4.90 m</td><td data-l="C · Ancho">1.10 m</td><td data-l="D · Largo">3.20 m</td><td data-l="Altura a alcanzar"><strong>5.50 m</strong></td></tr>
-          <tr><td data-l="Modelo"><strong>BFPR 4.25 M</strong></td><td data-l="Escalones">16 + T</td><td data-l="A · Plataforma">4.25 m</td><td data-l="B · Total">5.15 m</td><td data-l="C · Ancho">1.10 m</td><td data-l="D · Largo">3.35 m</td><td data-l="Altura a alcanzar"><strong>5.75 m</strong></td></tr>
-          <tr><td data-l="Modelo"><strong>BFPR 4.50 M</strong></td><td data-l="Escalones">17 + T</td><td data-l="A · Plataforma">4.50 m</td><td data-l="B · Total">5.40 m</td><td data-l="C · Ancho">1.10 m</td><td data-l="D · Largo">3.50 m</td><td data-l="Altura a alcanzar"><strong>6.00 m</strong></td></tr>
-          <tr><td data-l="Modelo"><strong>BFPR 4.75 M</strong></td><td data-l="Escalones">18 + T</td><td data-l="A · Plataforma">4.75 m</td><td data-l="B · Total">5.65 m</td><td data-l="C · Ancho">1.10 m</td><td data-l="D · Largo">3.65 m</td><td data-l="Altura a alcanzar"><strong>6.25 m</strong></td></tr>
-          <tr><td data-l="Modelo"><strong>BFPR 5.00 M</strong></td><td data-l="Escalones">19 + T</td><td data-l="A · Plataforma">5.00 m</td><td data-l="B · Total">5.90 m</td><td data-l="C · Ancho">1.20 m</td><td data-l="D · Largo">3.85 m</td><td data-l="Altura a alcanzar"><strong>6.50 m</strong></td></tr>
-          <tr><td data-l="Modelo"><strong>BFPR 5.50 M</strong></td><td data-l="Escalones">21 + T</td><td data-l="A · Plataforma">5.50 m</td><td data-l="B · Total">6.40 m</td><td data-l="C · Ancho">1.20 m</td><td data-l="D · Largo">4.00 m</td><td data-l="Altura a alcanzar"><strong>7.00 m</strong></td></tr>
+          <tr><td data-l="Modelo"><strong>BFPR 0.75 M</strong></td><td data-l="Escalones">2 + T</td><td data-l="A · Plataforma">0.75 m</td><td data-l="B · Total">1.65 m</td><td data-l="C · Ancho">0.80 m</td><td data-l="D · Largo">1.05 m</td><td data-l="Altura a alcanzar"><strong>2.45 m</strong></td></tr>
+          <tr><td data-l="Modelo"><strong>BFPR 1.00 M</strong></td><td data-l="Escalones">3 + T</td><td data-l="A · Plataforma">1.00 m</td><td data-l="B · Total">1.80 m</td><td data-l="C · Ancho">0.80 m</td><td data-l="D · Largo">1.20 m</td><td data-l="Altura a alcanzar"><strong>2.70 m</strong></td></tr>
+          <tr><td data-l="Modelo"><strong>BFPR 1.25 M</strong></td><td data-l="Escalones">4 + T</td><td data-l="A · Plataforma">1.25 m</td><td data-l="B · Total">2.15 m</td><td data-l="C · Ancho">0.80 m</td><td data-l="D · Largo">1.35 m</td><td data-l="Altura a alcanzar"><strong>2.95 m</strong></td></tr>
+          <tr><td data-l="Modelo"><strong>BFPR 1.50 M</strong></td><td data-l="Escalones">5 + T</td><td data-l="A · Plataforma">1.50 m</td><td data-l="B · Total">2.40 m</td><td data-l="C · Ancho">0.80 m</td><td data-l="D · Largo">1.50 m</td><td data-l="Altura a alcanzar"><strong>3.20 m</strong></td></tr>
+          <tr><td data-l="Modelo"><strong>BFPR 1.75 M</strong></td><td data-l="Escalones">6 + T</td><td data-l="A · Plataforma">1.75 m</td><td data-l="B · Total">2.65 m</td><td data-l="C · Ancho">0.80 m</td><td data-l="D · Largo">1.75 m</td><td data-l="Altura a alcanzar"><strong>3.45 m</strong></td></tr>
+          <tr><td data-l="Modelo"><strong>BFPR 2.00 M</strong></td><td data-l="Escalones">7 + T</td><td data-l="A · Plataforma">2.00 m</td><td data-l="B · Total">2.90 m</td><td data-l="C · Ancho">0.80 m</td><td data-l="D · Largo">2.00 m</td><td data-l="Altura a alcanzar"><strong>3.70 m</strong></td></tr>
+          <tr><td data-l="Modelo"><strong>BFPR 2.25 M</strong></td><td data-l="Escalones">8 + T</td><td data-l="A · Plataforma">2.25 m</td><td data-l="B · Total">3.15 m</td><td data-l="C · Ancho">0.85 m</td><td data-l="D · Largo">2.15 m</td><td data-l="Altura a alcanzar"><strong>3.95 m</strong></td></tr>
+          <tr><td data-l="Modelo"><strong>BFPR 2.50 M</strong></td><td data-l="Escalones">9 + T</td><td data-l="A · Plataforma">2.50 m</td><td data-l="B · Total">3.40 m</td><td data-l="C · Ancho">0.85 m</td><td data-l="D · Largo">2.30 m</td><td data-l="Altura a alcanzar"><strong>4.20 m</strong></td></tr>
+          <tr><td data-l="Modelo"><strong>BFPR 2.75 M</strong></td><td data-l="Escalones">10 + T</td><td data-l="A · Plataforma">2.75 m</td><td data-l="B · Total">3.65 m</td><td data-l="C · Ancho">0.85 m</td><td data-l="D · Largo">2.45 m</td><td data-l="Altura a alcanzar"><strong>4.45 m</strong></td></tr>
+          <tr><td data-l="Modelo"><strong>BFPR 3.00 M</strong></td><td data-l="Escalones">11 + T</td><td data-l="A · Plataforma">3.00 m</td><td data-l="B · Total">3.90 m</td><td data-l="C · Ancho">0.85 m</td><td data-l="D · Largo">2.60 m</td><td data-l="Altura a alcanzar"><strong>4.70 m</strong></td></tr>
+          <tr><td data-l="Modelo"><strong>BFPR 3.25 M</strong></td><td data-l="Escalones">12 + T</td><td data-l="A · Plataforma">3.25 m</td><td data-l="B · Total">4.15 m</td><td data-l="C · Ancho">0.85 m</td><td data-l="D · Largo">2.75 m</td><td data-l="Altura a alcanzar"><strong>4.95 m</strong></td></tr>
+          <tr><td data-l="Modelo"><strong>BFPR 3.50 M</strong></td><td data-l="Escalones">13 + T</td><td data-l="A · Plataforma">3.50 m</td><td data-l="B · Total">4.40 m</td><td data-l="C · Ancho">1.10 m</td><td data-l="D · Largo">2.90 m</td><td data-l="Altura a alcanzar"><strong>5.20 m</strong></td></tr>
+          <tr><td data-l="Modelo"><strong>BFPR 3.75 M</strong></td><td data-l="Escalones">14 + T</td><td data-l="A · Plataforma">3.75 m</td><td data-l="B · Total">4.65 m</td><td data-l="C · Ancho">1.10 m</td><td data-l="D · Largo">3.05 m</td><td data-l="Altura a alcanzar"><strong>5.45 m</strong></td></tr>
+          <tr><td data-l="Modelo"><strong>BFPR 4.00 M</strong></td><td data-l="Escalones">15 + T</td><td data-l="A · Plataforma">4.00 m</td><td data-l="B · Total">4.90 m</td><td data-l="C · Ancho">1.10 m</td><td data-l="D · Largo">3.20 m</td><td data-l="Altura a alcanzar"><strong>5.70 m</strong></td></tr>
+          <tr><td data-l="Modelo"><strong>BFPR 4.25 M</strong></td><td data-l="Escalones">16 + T</td><td data-l="A · Plataforma">4.25 m</td><td data-l="B · Total">5.15 m</td><td data-l="C · Ancho">1.10 m</td><td data-l="D · Largo">3.35 m</td><td data-l="Altura a alcanzar"><strong>5.95 m</strong></td></tr>
+          <tr><td data-l="Modelo"><strong>BFPR 4.50 M</strong></td><td data-l="Escalones">17 + T</td><td data-l="A · Plataforma">4.50 m</td><td data-l="B · Total">5.40 m</td><td data-l="C · Ancho">1.10 m</td><td data-l="D · Largo">3.50 m</td><td data-l="Altura a alcanzar"><strong>6.20 m</strong></td></tr>
+          <tr><td data-l="Modelo"><strong>BFPR 4.75 M</strong></td><td data-l="Escalones">18 + T</td><td data-l="A · Plataforma">4.75 m</td><td data-l="B · Total">5.65 m</td><td data-l="C · Ancho">1.10 m</td><td data-l="D · Largo">3.65 m</td><td data-l="Altura a alcanzar"><strong>6.45 m</strong></td></tr>
+          <tr><td data-l="Modelo"><strong>BFPR 5.00 M</strong></td><td data-l="Escalones">19 + T</td><td data-l="A · Plataforma">5.00 m</td><td data-l="B · Total">5.90 m</td><td data-l="C · Ancho">1.20 m</td><td data-l="D · Largo">3.85 m</td><td data-l="Altura a alcanzar"><strong>6.70 m</strong></td></tr>
+          <tr><td data-l="Modelo"><strong>BFPR 5.50 M</strong></td><td data-l="Escalones">21 + T</td><td data-l="A · Plataforma">5.50 m</td><td data-l="B · Total">6.40 m</td><td data-l="C · Ancho">1.20 m</td><td data-l="D · Largo">4.00 m</td><td data-l="Altura a alcanzar"><strong>7.20 m</strong></td></tr>
         </tbody>
       </table>
     </div>
@@ -826,7 +826,7 @@ function nearestBfpr(v){ var best=bfprAlu[0]; bfprAlu.forEach(function(h){ if(Ma
 function updateHeight(){
   var v=parseFloat(range.value);
   document.getElementById('hVal').textContent=v.toFixed(2);
-  document.getElementById('reachVal').textContent=(v+2).toFixed(2)+" m";
+  document.getElementById('reachVal').textContent=(v+1.7).toFixed(2)+" m";
   document.getElementById('meterFill').style.width=((v-0.75)/(5.5-0.75)*100)+"%";
   var rec;
   if(v<=4){ var nb=nearestBfpr(v); var nbTxt=nb.toFixed(2); var esp = nb===3.6 ? " ESPECIAL" : "";
@@ -853,7 +853,7 @@ document.addEventListener('click', function(e){
 });
 </script>
 <script>
-/* Tabla dinámica de medidas BFPR de acero — altura a alcanzar = plataforma + 1.50 m (base estándar) */
+/* Tabla dinámica de medidas BFPR de acero — altura a alcanzar = plataforma + 1.70 m (altura aproximada de una persona) */
 (function(){
   var MED=[["0.75",2,"1.65","0.80","1.05"],["1.00",3,"1.80","0.80","1.20"],["1.25",4,"2.15","0.80","1.35"],["1.50",5,"2.40","0.80","1.50"],["1.75",6,"2.65","0.80","1.75"],["2.00",7,"2.90","0.80","2.00"],["2.25",8,"3.15","0.85","2.15"],["2.50",9,"3.40","0.85","2.30"],["2.75",10,"3.65","0.85","2.45"],["3.00",11,"3.90","0.85","2.60"],["3.25",12,"4.15","0.85","2.75"],["3.50",13,"4.40","1.10","2.90"],["3.75",14,"4.65","1.10","3.05"],["4.00",15,"4.90","1.10","3.20"],["4.25",16,"5.15","1.10","3.35"],["4.50",17,"5.40","1.10","3.50"],["4.75",18,"5.65","1.10","3.65"],["5.00",19,"5.90","1.20","3.85"],["5.50",21,"6.40","1.20","4.00"]];
   var btns=document.getElementById('medBtns'); if(!btns) return;
@@ -864,7 +864,7 @@ document.addEventListener('click', function(e){
     document.getElementById('medB').textContent=r[2]+" m";
     document.getElementById('medC').textContent=r[3]+" m";
     document.getElementById('medD').textContent=r[4]+" m";
-    document.getElementById('medE').textContent=(parseFloat(r[0])+1.50).toFixed(2)+" m";
+    document.getElementById('medE').textContent=(parseFloat(r[0])+1.70).toFixed(2)+" m";
     var q=document.getElementById('medQuote');
     q.setAttribute('data-model',"ACERO "+r[0]); q.setAttribute('data-altura',r[0]+" m");
     btns.querySelectorAll('button').forEach(function(b){ b.classList.toggle('on', b.textContent===r[0]); });
