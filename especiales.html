@@ -351,6 +351,18 @@ body{font-size:15px}
 .dp-diagram figcaption{padding:13px 16px;font-weight:700;line-height:1.4;text-align:center}
 .dp-diagram figcaption span{display:block;font-weight:500;color:var(--muted);font-size:.93rem;margin-top:2px;line-height:1.5}
 @media(max-width:860px){.dp-grid{grid-template-columns:1fr}}
+/* ===== Mosaico de especiales ===== */
+.mosaic{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px}
+.mosaic a{display:block;position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow-sm);background:#f7f7f4;text-decoration:none}
+.mosaic img{width:100%;height:100%;object-fit:contain;display:block;background:#f7f7f4}
+.mosaic .m-big{grid-column:span 2;grid-row:span 2}
+.mosaic .m-wide{grid-column:span 2}
+.mosaic figure{margin:0;height:100%}
+.mosaic figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 10px;font-weight:700;color:#fff;line-height:1.25;background:linear-gradient(transparent,rgba(0,0,0,.72))}
+.mosaic figcaption span{display:block;font-weight:500;font-size:.85rem;color:#e8e8e8}
+.mosaic a{height:190px}
+.mosaic .m-big{height:394px}
+@media(max-width:860px){.mosaic{grid-template-columns:repeat(2,1fr)}.mosaic a{height:160px}.mosaic .m-big{height:334px}}
 /* ===== Bancos de trabajo ===== */
 .bt-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px;align-items:start}
 @media(max-width:860px){.bt-grid{grid-template-columns:1fr}}
@@ -415,6 +427,18 @@ body{font-size:15px}
   </div>
 </div></section>
 <section style="padding-top:0"><div class="wrap">
+  <div class="kicker">Todo lo especial, de un vistazo</div>
+  <h2>Nuestras fabricaciones especiales</h2>
+  <p class="sub">Toca cualquier imagen para ver su ficha completa.</p>
+  <div class="mosaic">
+    <a class="m-big" href="#doble-plataforma"><figure><img src="img/foto-48.jpg" alt="Escalera industrial de doble plataforma BFPR-DP-4.00 M instalada en un almacén — foto real"><figcaption>Doble plataforma BFPR-DP-4.00 M<span>Tarimas a 2.00 y 4.00 m</span></figcaption></figure></a>
+    <a href="aluminio.html"><figure><img src="img/foto-12.jpg" alt="Escalera móvil BFPR 3.60 ESPECIAL de aluminio con plataforma amplia — foto real"><figcaption>BFPR 3.60 Especial<span>Plataforma amplia de aluminio</span></figcaption></figure></a>
+    <a href="#bancos"><figure><img src="img/foto-52.jpg" alt="Banco de trabajo de aluminio de 4 niveles con topes niveladores — foto real"><figcaption>Banco de trabajo · 4 niveles<span>3 peldaños + plataforma</span></figcaption></figure></a>
+    <a href="#bancos"><figure><img src="img/foto-50.jpg" alt="Banco de trabajo de aluminio de 2 niveles — foto real"><figcaption>Banco de trabajo · 2 niveles<span>1 peldaño + plataforma</span></figcaption></figure></a>
+    <a href="#bancos"><figure><img src="img/foto-51.jpg" alt="Banco de trabajo de aluminio de 3 niveles — foto real"><figcaption>Banco de trabajo · 3 niveles<span>2 peldaños + plataforma</span></figcaption></figure></a>
+  </div>
+</div></section>
+<section style="padding-top:0" id="doble-plataforma"><div class="wrap">
   <div class="kicker">Fabricación especial · Un modelo real</div>
   <h2>Escalera industrial de doble plataforma</h2>
   <p class="sub">Modelo <b>BFPR-DP-4.00 M</b>: estructura autoportante con dos niveles de trabajo — tarima intermedia a 2.00 m y tarima superior a 4.00 m — para acceso seguro en almacén. Diseño móvil con sistema de frenado industrial, fabricada por Escaleras Solano bajo normativa ANSI y OSHA. Ya está instalada y en operación.</p>
@@ -456,7 +480,7 @@ body{font-size:15px}
     <figcaption>Vista lateral con cotas<span>Tarima superior 4.00 m · Tarima intermedia 2.00 m · Altura total 4.90 m · Largo de base 3.50 m</span></figcaption>
   </figure>
 </div></section>
-<section style="padding-top:0"><div class="wrap">
+<section style="padding-top:0" id="bancos"><div class="wrap">
   <div class="kicker">Fabricación especial · Bancos de trabajo</div>
   <h2>Bancos de trabajo de aluminio</h2>
   <p class="sub">Bancos fijos de aluminio con peldaños y plataforma de <b>lámina diamante antiderrapante</b>: estructura ligera y resistente, ideales para taller, almacén y mantenimiento. Se fabrican en <b>2, 3 y 4 niveles</b>; el modelo de 4 niveles lleva topes niveladores ajustables.</p>
