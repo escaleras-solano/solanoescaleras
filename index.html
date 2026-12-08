@@ -61,16 +61,17 @@ header.site .wrap{display:flex;align-items:center;justify-content:space-between;
 .logo-img{width:54px;height:54px;border-radius:12px;object-fit:cover;border:1px solid var(--line-strong);flex:none}
 .logo b{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-size:1.6rem;letter-spacing:.01em;line-height:.95;display:block;text-transform:uppercase;color:var(--ink)}
 .logo-sub{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700}
-nav.main{display:flex;gap:2px;align-items:center}
-nav.main a{text-decoration:none;font-weight:700;padding:12px 14px;border-radius:999px;font-size:1rem;min-height:48px;display:inline-flex;align-items:center}
-nav.main a:hover{background:var(--surface2);text-decoration:underline;text-underline-offset:4px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;cursor:pointer;text-decoration:none;font-weight:800;padding:14px 22px;border-radius:999px;font-size:1.02rem;line-height:1.2;text-align:center;min-height:52px}
+nav.main{display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+nav.main a{text-decoration:none;font-weight:700;padding:8px 12px;border-radius:999px;font-size:.93rem;min-height:43px;display:inline-flex;align-items:center}
+nav.main a:not(.btn){border:1.5px solid var(--line-strong);background:#fff}
+nav.main a:not(.btn):hover{background:var(--surface-yellow);border-color:var(--yellow-border)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;cursor:pointer;text-decoration:none;font-weight:800;padding:11px 18px;border-radius:999px;font-size:.97rem;line-height:1.2;text-align:center;min-height:47px}
 .btn-yellow{background:var(--yellow);color:var(--yellow-ink);border:1.5px solid var(--yellow-border)} .btn-yellow:hover{background:#ffd21a}
 .btn-dark{background:var(--dark);color:#fff;border:1.5px solid var(--dark)} .btn-dark:hover{background:#000}
 .btn-wa{background:var(--green-bright);color:#052e16;border:1.5px solid #1da851} .btn-wa:hover{background:#20bd5a}
 .btn-ghost{background:#fff;border:1.5px solid var(--line-strong);color:var(--ink)} .btn-ghost:hover{border-color:var(--ink);background:var(--surface2)}
 .btn-outline{background:#fff;color:var(--ink);border:1.5px solid var(--line-strong)} .btn-outline:hover{border-color:var(--ink)}
-.btn-sm{padding:11px 18px;font-size:.98rem;min-height:48px}
+.btn-sm{padding:9px 14px;font-size:.92rem;min-height:43px}
 @media(max-width:860px){ nav.main a{display:none} nav.main a.btn{display:inline-flex} .logo .logo-sub{display:none} }
 /* hero — fondo blanco, mucho aire */
 .hero{background:#ffffff;color:var(--ink);overflow:hidden;border-bottom:1px solid var(--line)}
@@ -168,7 +169,7 @@ input[type=range]{width:100%;accent-color:var(--yellow-border);min-height:48px;c
 .steps-dots i.on{background:var(--yellow);border-color:var(--yellow-border)}
 .step-label{font-size:.88rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--ink);background:var(--surface2);border:1px solid var(--line);display:inline-block;padding:7px 11px;border-radius:999px}
 .choices{display:grid;gap:11px;margin:14px 0 18px}
-.choice{display:flex;gap:13px;align-items:flex-start;text-align:left;width:100%;background:#fff;border:1.5px solid var(--line-strong);border-radius:16px;padding:16px;cursor:pointer;font:inherit;color:var(--ink);min-height:56px;line-height:1.45}
+.choice{display:flex;gap:13px;align-items:flex-start;text-align:left;width:100%;background:#fff;border:1.5px solid var(--line-strong);border-radius:16px;padding:13px;cursor:pointer;font:inherit;color:var(--ink);min-height:50px;line-height:1.45}
 .choice:hover{border-color:var(--ink);background:var(--bg-soft)} .choice.sel{border-color:var(--yellow-border);background:var(--surface-yellow);box-shadow:0 0 0 3px rgba(255,196,0,.28)}
 .choice b{display:block;font-size:1.04rem;line-height:1.3} .choice span{color:var(--muted);font-size:.95rem}
 .choice .dot{width:24px;height:24px;border-radius:50%;border:2.5px solid #9aa396;flex:0 0 auto;margin-top:2px;display:grid;place-items:center;background:#fff}
@@ -269,8 +270,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:14px 30px;justify-content:space-bet
 footer strong{color:var(--ink)}
 /* floating */
 .wa-float{position:fixed;right:16px;bottom:88px;z-index:50;width:62px;height:62px;border-radius:50%;background:var(--green-bright);display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.18);text-decoration:none;font-size:1.6rem;border:2px solid #fff}
-.quickbar{border-top:1px solid var(--line);background:#fff}.quickbar .wrap{display:flex;gap:8px;padding-top:8px;padding-bottom:8px}.qb{flex:1;display:flex;align-items:center;justify-content:center;text-align:center;padding:10px 6px;border-radius:10px;font-weight:800;text-decoration:none;font-size:.93rem;line-height:1.15}.qb-alu{background:#eef1f4;color:var(--ink)}.qb-ace{background:var(--yellow);color:var(--yellow-ink);border:1px solid var(--yellow-border)}.qb-esp{background:var(--ink);color:#fff}@media(max-width:760px){.qb{font-size:.82rem;padding:9px 4px}}.btn-ig{background:var(--ink);color:#fff}.mobile-bar{position:fixed;left:0;right:0;bottom:0;z-index:49;background:#ffffff;border-top:1px solid var(--line);display:none;grid-template-columns:1fr 1fr 1fr;padding:10px;gap:8px;box-shadow:0 -4px 20px rgba(0,0,0,.06)}
-.mobile-bar a{min-height:52px}
+.quickbar{border-top:1px solid var(--line);background:#fff}.quickbar .wrap{display:flex;gap:8px;padding-top:8px;padding-bottom:8px}.qb{flex:1;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 6px;border-radius:10px;font-weight:800;text-decoration:none;font-size:.88rem;line-height:1.15}.qb-alu{background:#eef1f4;color:var(--ink)}.qb-ace{background:var(--yellow);color:var(--yellow-ink);border:1px solid var(--yellow-border)}.qb-esp{background:var(--ink);color:#fff}@media(max-width:760px){.qb{font-size:.78rem;padding:7px 4px}}.btn-ig{background:var(--ink);color:#fff}.mobile-bar{position:fixed;left:0;right:0;bottom:0;z-index:49;background:#ffffff;border-top:1px solid var(--line);display:none;grid-template-columns:1fr 1fr 1fr;padding:10px;gap:8px;box-shadow:0 -4px 20px rgba(0,0,0,.06)}
+.mobile-bar a{min-height:47px}
 @media(max-width:760px){.mobile-bar{display:grid;bottom:0;border-bottom:1px solid var(--line);box-shadow:0 -4px 20px rgba(0,0,0,.06),0 4px 14px rgba(0,0,0,.05)} .wa-float{bottom:88px} html{scroll-padding-bottom:130px} a,button,input,select,summary,[role="button"]{scroll-margin-bottom:150px} }
 .toast{position:fixed;left:50%;transform:translateX(-50%);bottom:150px;background:var(--dark);color:#fff;padding:13px 18px;border-radius:999px;z-index:60;display:none;font-weight:700;box-shadow:var(--shadow)}
 @media(max-width:520px){
@@ -325,9 +326,15 @@ footer{text-align:center}
 html{font-size:15px}
 body{font-size:15.5px}
 @media (max-width:760px){h1{font-size:1.95rem}}
-.qb{font-size:.8rem;padding:7px 5px}
-.mobile-bar{padding:7px;gap:6px}
-.mobile-bar a{min-height:44px;font-size:.88rem}
+.qb{font-size:.76rem;padding:6px 5px}
+.mobile-bar{padding:6px;gap:5px}
+.mobile-bar a{min-height:42px;font-size:.85rem}
+header.site .logo-img{width:44px;height:44px}
+header.site .logo b{font-size:1.35rem}
+header.site .btn{padding:8px 13px;font-size:.88rem;min-height:40px}
+header.site nav.main a{min-height:40px;padding:7px 11px}
+.mobile-bar a{min-height:40px;padding:8px 6px;font-size:.82rem}
+.mobile-bar svg{width:17px;height:17px}
 </style>
 
 <style>
@@ -374,10 +381,10 @@ h1{font-size:clamp(1.6rem,2.9vw,2.3rem)}
     <span><b>Escaleras Solano</b><span class="logo-sub">Aluminio · Acero</span></span>
   </a>
   <nav class="main" aria-label="Principal">
-<a href="index.html">Inicio</a><a href="aluminio.html">Aluminio</a><a href="acero.html">Acero</a><a href="especiales.html">Fabricación especial</a><a href="index.html#cotizador">Cotizador</a><a href="index.html#contacto">Contacto</a>
+<a href="index.html">Inicio</a><a href="aluminio.html">Escaleras de aluminio</a><a href="acero.html">Escaleras de acero</a><a href="especiales.html">Escaleras de fabricación especial</a><a href="index.html#cotizador">Cotizador</a><a href="index.html#contacto">Contacto</a>
 <a class="btn btn-yellow btn-sm" href="tel:+525528906207"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true" style="flex:none"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>Llámanos y te cotizamos</a>
 </nav>
-</div><div class="quickbar"><div class="wrap"><a class="qb qb-alu" href="aluminio.html">Plataforma de aluminio</a><a class="qb qb-ace" href="acero.html">Plataforma de acero</a><a class="qb qb-esp" href="especiales.html">Fabricación especial</a></div></div></header>
+</div><div class="quickbar"><div class="wrap"><a class="qb qb-alu" href="aluminio.html">Escaleras de aluminio</a><a class="qb qb-ace" href="acero.html">Escaleras de acero</a><a class="qb qb-esp" href="especiales.html">Escaleras de fabricación especial</a></div></div></header>
 
 <main id="inicio">
 <!-- HERO -->
@@ -523,7 +530,7 @@ h1{font-size:clamp(1.6rem,2.9vw,2.3rem)}
 <!-- TABLA DINÁMICA DE MEDIDAS BFPR ACERO -->
 <style>
 .med-btns{display:grid;grid-template-columns:repeat(auto-fill,minmax(62px,1fr));gap:8px;margin:16px 0}
-.med-btns button{font:inherit;font-weight:600;padding:10px 4px;border:1.5px solid var(--line-strong);background:#fff;border-radius:12px;cursor:pointer;color:var(--ink)}
+.med-btns button{font:inherit;font-weight:600;padding:8px 4px;border:1.5px solid var(--line-strong);background:#fff;border-radius:12px;cursor:pointer;color:var(--ink)}
 .med-btns button:hover{border-color:var(--ink)}
 .med-btns button.on{background:var(--yellow);border-color:var(--yellow-border);box-shadow:0 0 0 3px rgba(255,196,0,.28)}
 .med-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:10px;margin:14px 0}
@@ -598,57 +605,15 @@ h1{font-size:clamp(1.6rem,2.9vw,2.3rem)}
   </div>
 </div></section>
 
-<!-- PARA QUIÉN SON -->
-
-<section id="usos" style="padding-top:0"><div class="wrap">
-  <div class="kicker">¿Para quién son?</div>
-  <h2>Una escalera para cada tipo de trabajo</h2>
-  <p class="sub">No todos suben por lo mismo: unos hacen picking todo el día, otros dan mantenimiento con las dos manos ocupadas y otros solo acomodan mercancía en la bodega. Por eso primero preguntamos el uso — y de ahí sale el modelo correcto.</p>
-  <div class="uses-grid">
-    <article class="use-card">
-      <h3>Almacenes y CEDIS</h3>
-      <p>Picking, inventarios y acomodo de mercancía en racks, del nivel bajo al rack alto. Trabajo repetido, todo el turno, con la escalera moviéndose de pasillo en pasillo.</p>
-      <span class="linea">Línea sugerida: <b>Acero BFPR</b> para racks altos y alto tráfico · <b>Aluminio</b> si se mueve a cada rato</span>
-    </article>
-    <article class="use-card">
-      <h3>Plantas de producción</h3>
-      <p>Acceso seguro para operar, revisar y dar servicio dentro de la planta, donde la escalera se usa a diario y no puede fallar a mitad del turno.</p>
-      <span class="linea">Línea sugerida: <b>Acero BFPR</b> para trabajo continuo, según la altura</span>
-    </article>
-    <article class="use-card">
-      <h3>Comercio y retail</h3>
-      <p>Bodega de tienda, acomodo de producto en anaqueles y surtido en piso de venta. Se mueve seguido, entre pasillos y con poco personal disponible.</p>
-      <span class="linea">Línea sugerida: <b>Plataforma de aluminio</b>, ligera y fácil de desplazar con una sola persona</span>
-    </article>
-    <article class="use-card">
-      <h3>Mantenimiento e instalaciones</h3>
-      <p>Trabajos en altura donde necesitas quedarte arriba un rato: revisar, ajustar o instalar con las dos manos libres, no solo subir y bajar.</p>
-      <span class="linea">Línea sugerida: <b>Acero BFPR</b>, según la altura de trabajo</span>
-    </article>
-    <article class="use-card">
-      <h3>Construcción</h3>
-      <p>Apoyo en obra e instalaciones para alcanzar áreas de trabajo con una plataforma firme, en lugar de improvisar con escaleras que no son para eso.</p>
-      <span class="linea">Línea sugerida: según altura y uso — <b>te asesoramos antes de cotizar</b></span>
-    </article>
-    <article class="use-card">
-      <h3>Manejo de mercancías</h3>
-      <p>Carga, acomodo y surtido de mercancía en bodegas y áreas de embarque, donde la altura cambia según el rack o la tarima que toca atender.</p>
-      <span class="linea">Línea sugerida: <b>Aluminio</b> para movimiento constante · <b>Acero BFPR</b> de 0.75 a 5.50 m para mayor altura</span>
-    </article>
-  </div>
-</div></section>
-
 <!-- SEGURIDAD + A LA MEDIDA -->
 
 <section class="safety"><div class="wrap">
-  <div class="kicker">Seguridad y comodidad</div>
-  <h2>Pensadas para trabajar, no solo para subir</h2>
-  <p class="sub">Una escalera con plataforma se compra para trabajar arriba con seguridad. Estas son las características que cuidamos en nuestras líneas — y en la línea BFPR de aluminio ya vienen especificadas ficha por ficha:</p>
-  <div class="feat-grid">
-    <div class="feat"><div class="num">01</div><h3>Plataforma diamante antideslizante</h3><p>En BFPR aluminio: lámina estampada patrón diamante de 3.4 mm (aleación 3003-H22), de 0.50 × 0.50 m en modelos estándar, para trabajar con las dos manos libres.</p></div>
-    <div class="feat"><div class="num">02</div><h3>Pasamanos continuo en ambos lados</h3><p>En BFPR aluminio: tubos circulares de Ø25 mm en aleación 6063, con apoyo al subir, al bajar y mientras trabajas sobre la plataforma.</p></div>
-    <div class="feat"><div class="num">03</div><h3>Peldaños de 13.5 cm antideslizantes</h3><p>En BFPR aluminio: peldaño sólido de 2.8 mm con relieve antideslizante y huella de 13.5 cm de ancho, pensado para uso diario.</p></div>
-    <div class="feat"><div class="num">04</div><h3>4 ruedas de poliuretano con freno</h3><p>En BFPR aluminio: ruedas rojas de Ø101.6 mm — 2 giratorias delanteras con freno individual y 2 fijas traseras — para llevarla a donde está el trabajo sin cargarla.</p></div>
+  <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px 26px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 22px">
+    <b style="font-size:1.02rem">Seguridad y comodidad:</b>
+    <span>✓ Plataforma diamante antideslizante</span>
+    <span>✓ Pasamanos en ambos lados</span>
+    <span>✓ Peldaños anchos antideslizantes</span>
+    <span>✓ Ruedas de poliuretano con freno</span>
   </div>
 
   <div class="custom-band">
