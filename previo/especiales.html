@@ -62,9 +62,10 @@ header.site .wrap{display:flex;align-items:center;justify-content:space-between;
 .logo-img{width:54px;height:54px;border-radius:12px;object-fit:cover;border:1px solid var(--line-strong);flex:none}
 .logo b{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-size:1.6rem;letter-spacing:.01em;line-height:.95;display:block;text-transform:uppercase;color:var(--ink)}
 .logo-sub{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700}
-nav.main{display:flex;gap:2px;align-items:center}
-nav.main a{text-decoration:none;font-weight:700;padding:12px 14px;border-radius:999px;font-size:1rem;min-height:48px;display:inline-flex;align-items:center}
-nav.main a:hover{background:var(--surface2);text-decoration:underline;text-underline-offset:4px}
+nav.main{display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+nav.main a{text-decoration:none;font-weight:700;padding:9px 13px;border-radius:999px;font-size:.93rem;min-height:46px;display:inline-flex;align-items:center}
+nav.main a:not(.btn){border:1.5px solid var(--line-strong);background:#fff}
+nav.main a:not(.btn):hover{background:var(--surface-yellow);border-color:var(--yellow-border)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;cursor:pointer;text-decoration:none;font-weight:800;padding:14px 22px;border-radius:999px;font-size:1.02rem;line-height:1.2;text-align:center;min-height:52px}
 .btn-yellow{background:var(--yellow);color:var(--yellow-ink);border:1.5px solid var(--yellow-border)} .btn-yellow:hover{background:#ffd21a}
 .btn-dark{background:var(--dark);color:#fff;border:1.5px solid var(--dark)} .btn-dark:hover{background:#000}
@@ -376,7 +377,7 @@ body{font-size:15px}
     <span><b>Escaleras Solano</b><span class="logo-sub">Aluminio · Acero</span></span>
   </a>
   <nav class="main" aria-label="Principal">
-<a href="index.html">Inicio</a><a href="aluminio.html">Aluminio</a><a href="acero.html">Acero</a><a href="especiales.html">Fabricación especial</a><a href="index.html#cotizador">Cotizador</a><a href="index.html#contacto">Contacto</a>
+<a href="index.html">Inicio</a><a href="aluminio.html">Escaleras de aluminio</a><a href="acero.html">Escaleras de acero</a><a href="especiales.html">Escaleras de fabricación especial</a><a href="index.html#cotizador">Cotizador</a><a href="index.html#contacto">Contacto</a>
 <a class="btn btn-yellow btn-sm" href="tel:+525528906207"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true" style="flex:none"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>Llámanos y te cotizamos</a>
 </nav>
 </div><div class="quickbar"><div class="wrap"><a class="qb qb-alu" href="aluminio.html">Plataforma de aluminio</a><a class="qb qb-ace" href="acero.html">Plataforma de acero</a><a class="qb qb-esp" href="especiales.html">Fabricación especial</a></div></div></header>
