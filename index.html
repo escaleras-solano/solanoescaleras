@@ -318,6 +318,15 @@ footer strong{color:var(--ink)}
 .table-wrap table.ficha-cmp thead th{padding:9px 6px;font-size:.72rem;letter-spacing:0}
 .table-wrap table.ficha-cmp td{padding:9px;font-size:.84rem;border-bottom:1px solid var(--line)}
 }
+.guias-cards{display:grid;grid-template-columns:1fr;gap:12px;margin-top:14px}
+@media(min-width:760px){.guias-cards{grid-template-columns:repeat(3,1fr)}}
+.guia-card{display:flex;flex-direction:column;gap:2px;padding:16px 18px;border-radius:16px;text-decoration:none;position:relative;box-shadow:0 2px 10px rgba(0,0,0,.10);color:var(--ink)}
+.guia-card .gc-t{font-family:"Barlow Condensed";font-size:1.45rem;font-weight:700;text-transform:uppercase;letter-spacing:.02em;line-height:1.05;padding-right:26px}
+.guia-card .gc-s{font-size:.95rem;opacity:.85}
+.guia-card .gc-a{position:absolute;right:16px;top:12px;font-size:1.35rem;font-weight:800}
+.gc-gray{background:#eceee9}
+.gc-yellow{background:var(--yellow)}
+.gc-dark{background:var(--ink);color:#fff}
 </style>
 <link rel="canonical" href="https://solanoescaleras.com/">
 <meta property="og:type" content="website">
@@ -662,11 +671,13 @@ h1{font-size:clamp(1.6rem,2.9vw,2.3rem)}
 
 
 <div style="background:var(--surface-yellow);border-top:1.5px solid #f0d24a;border-bottom:1.5px solid #f0d24a">
-  <div class="wrap" style="display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;padding:16px 0">
-    <b>¿Tienes dudas?</b>
-    <a href="preguntas-frecuentes.html" style="font-weight:800;text-decoration:underline">Preguntas frecuentes</a>
-    <a href="escalera-tipo-avion.html" style="font-weight:800;text-decoration:underline">Guía: escalera tipo avión</a>
-    <a href="escaleras-industriales.html" style="font-weight:800;text-decoration:underline">Guía: escaleras industriales</a>
+  <div class="wrap" style="padding:20px 0">
+    <b style="font-size:1.15rem">¿Tienes dudas? Empieza por aquí:</b>
+    <div class="guias-cards">
+      <a class="guia-card gc-gray" href="preguntas-frecuentes.html"><span class="gc-t">Preguntas frecuentes</span><span class="gc-s">Medidas, precios, envíos y garantía</span><span class="gc-a">→</span></a>
+      <a class="guia-card gc-yellow" href="escalera-tipo-avion.html"><span class="gc-t">Guía: escalera tipo avión</span><span class="gc-s">Qué es, cómo se mide y cuánto cuesta</span><span class="gc-a">→</span></a>
+      <a class="guia-card gc-dark" href="escaleras-industriales.html"><span class="gc-t">Guía: escaleras industriales</span><span class="gc-s">Tipos, usos y cómo elegir la tuya</span><span class="gc-a">→</span></a>
+    </div>
   </div>
 </div>
 
