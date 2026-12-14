@@ -329,6 +329,19 @@ table.altura-tabla tr:nth-child(even) td{background:#eef0e9}
 .table-wrap table.ficha-cmp td:first-child{border-left:none;font-weight:700}
 .table-wrap table.ficha-cmp tr:nth-child(even) td{background:#eef0e9}
 .table-wrap table.ficha-cmp .fc-link{color:#141414;font-weight:700;text-decoration:underline}
+
+@media(max-width:640px){
+.table-wrap table.ficha-cmp{display:table}
+.table-wrap table.ficha-cmp tr{display:table-row;background:transparent !important;padding:0;border-top:0}
+.table-wrap table.ficha-cmp td{display:table-cell}
+.table-wrap table.ficha-cmp th{display:table-cell}
+.table-wrap table.ficha-cmp td::before{content:none;display:none}
+table.altura-tabla{display:table}
+table.altura-tabla tr{display:table-row;background:transparent !important;padding:0;border-top:0}
+table.altura-tabla td{display:table-cell}
+table.altura-tabla th{display:table-cell}
+table.altura-tabla td::before{content:none;display:none}
+}
 </style>
 <link rel="canonical" href="https://solanoescaleras.com/acero.html">
 <meta property="og:type" content="website">
