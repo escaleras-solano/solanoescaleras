@@ -284,6 +284,15 @@ footer strong{color:var(--ink)}
   .topbar .wrap{padding:6px 0;gap:4px 16px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto} *{transition:none !important}}
+.guias-cards{display:grid;grid-template-columns:1fr;gap:12px;margin-top:14px}
+@media(min-width:760px){.guias-cards{grid-template-columns:repeat(3,1fr)}}
+.guia-card{display:flex;flex-direction:column;gap:2px;padding:16px 18px;border-radius:16px;text-decoration:none;position:relative;box-shadow:0 2px 10px rgba(0,0,0,.10);color:var(--ink)}
+.guia-card .gc-t{font-family:"Barlow Condensed";font-size:1.45rem;font-weight:700;text-transform:uppercase;letter-spacing:.02em;line-height:1.05;padding-right:26px}
+.guia-card .gc-s{font-size:.95rem;opacity:.85}
+.guia-card .gc-a{position:absolute;right:16px;top:12px;font-size:1.35rem;font-weight:800}
+.gc-gray{background:#eceee9}
+.gc-yellow{background:var(--yellow)}
+.gc-dark{background:var(--ink);color:#fff}
 </style>
 <link rel="canonical" href="https://solanoescaleras.com/especiales.html">
 <meta property="og:type" content="website">
@@ -413,7 +422,7 @@ body{font-size:15px}
           <li><span>Largo y ancho de base</span><b>Según tu espacio</b></li>
           <li><span>Tamaño de plataforma</span><b>A convenir</b></li>
           <li><span>Material</span><b>Aluminio o acero</b></li>
-          <li><span>Freno (en acero)</span><b>En rueda o de pedal</b></li>
+          <li><span>Freno (en acero)</span><b>Total en ruedas, de resorte (hasta 2.00 m) o de pedal (hasta 3.50 m)</b></li>
         </ul>
         <p style="margin-top:10px">Cada proyecto se cotiza por separado: el precio y el tiempo de fabricación dependen de las medidas y del material.</p>
       </div>
@@ -562,6 +571,17 @@ body{font-size:15px}
     <a class="btn btn-ghost" href="index.html#contacto">Contacto y ubicación</a></p>
   </div>
 </div></section>
+<div style="background:var(--surface-yellow,#fff8d6);border-top:1.5px solid #f0d24a;border-bottom:1.5px solid #f0d24a">
+  <div class="wrap" style="padding:20px 0">
+    <b style="font-size:1.15rem">¿Tienes dudas? Empieza por aquí:</b>
+    <div class="guias-cards">
+      <a class="guia-card gc-gray" href="preguntas-frecuentes.html"><span class="gc-t">Preguntas frecuentes</span><span class="gc-s">Medidas, precios, envíos y garantía</span><span class="gc-a">→</span></a>
+      <a class="guia-card gc-yellow" href="escalera-tipo-avion.html"><span class="gc-t">Guía: escalera tipo avión</span><span class="gc-s">Qué es, cómo se mide y cuánto cuesta</span><span class="gc-a">→</span></a>
+      <a class="guia-card gc-dark" href="escaleras-industriales.html"><span class="gc-t">Guía: escaleras industriales</span><span class="gc-s">Tipos, usos y cómo elegir la tuya</span><span class="gc-a">→</span></a>
+    </div>
+  </div>
+</div>
+
 <footer><div class="wrap">
   <span><strong>ESCALERAS SOLANO</strong> · Fabricantes de escaleras para uso comercial e industrial · +55 años</span>
   <span>Av. Andrés Molina Enríquez 907, Iztapalapa, CDMX · 55 2890 6207 · WhatsApp 55 1511 6648 · Horario 9:00–18:00 · Envíos a todo México · Instagram <a href="https://www.instagram.com/escaleras_solano" target="_blank" rel="noopener" style="font-weight:700;color:var(--ink)">@escaleras_solano</a></span>

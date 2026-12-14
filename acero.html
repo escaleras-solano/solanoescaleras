@@ -14,7 +14,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
-<meta name="description" content="Escaleras móviles BFPR de acero al carbón de 0.75 a 5.50 m, capacidad 200 kg, freno en rueda o de pedal. Ficha técnica por modelo. Fabricación propia en CDMX.">
+<meta name="description" content="Escaleras móviles BFPR de acero al carbón de 0.75 a 5.50 m, capacidad 200 kg, freno total en ruedas, de resorte o de pedal. Ficha técnica por modelo. Fabricación propia en CDMX.">
 <link rel="icon" type="image/png" href="/img/favicon.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <title>Escaleras de acero con plataforma BFPR | Escaleras Solano</title>
@@ -292,6 +292,67 @@ footer strong{color:var(--ink)}
 .v360-cap span{color:var(--muted);font-size:.95rem}
 .v360-single{max-width:400px;margin:26px auto 0}
 @media(max-width:640px){.v360-grid{gap:12px}.v360-cap{padding:10px 12px 12px}.v360-cap b{font-size:.98rem}.v360-cap span{font-size:.88rem}}
+.guias-cards{display:grid;grid-template-columns:1fr;gap:12px;margin-top:14px}
+@media(min-width:760px){.guias-cards{grid-template-columns:repeat(3,1fr)}}
+.guia-card{display:flex;flex-direction:column;gap:2px;padding:16px 18px;border-radius:16px;text-decoration:none;position:relative;box-shadow:0 2px 10px rgba(0,0,0,.10);color:var(--ink)}
+.guia-card .gc-t{font-family:"Barlow Condensed";font-size:1.45rem;font-weight:700;text-transform:uppercase;letter-spacing:.02em;line-height:1.05;padding-right:26px}
+.guia-card .gc-s{font-size:.95rem;opacity:.85}
+.guia-card .gc-a{position:absolute;right:16px;top:12px;font-size:1.35rem;font-weight:800}
+.gc-gray{background:#eceee9}
+.gc-yellow{background:var(--yellow)}
+.gc-dark{background:var(--ink);color:#fff}
+
+.frenos-grid{display:grid;grid-template-columns:1fr;gap:14px;margin-top:18px}
+@media(min-width:760px){.frenos-grid{grid-template-columns:repeat(3,1fr)}}
+.freno-card{background:#fff;border:1px solid #e3e3da;border-radius:14px;overflow:hidden;text-align:left}
+.freno-card img{width:100%;height:190px;object-fit:contain;background:#f7f7f4;display:block}
+.freno-card .fc-body{padding:14px 16px 16px}
+.freno-card h3{margin:0 0 6px;font-size:1.12rem}
+.freno-card p{margin:0;color:#555;font-size:.96rem;line-height:1.45}
+.freno-card .fc-tag{display:inline-block;margin-top:10px;background:#f5c500;color:#141414;font-weight:700;font-size:.78rem;padding:3px 10px;border-radius:20px}
+
+.altura-grid{display:grid;grid-template-columns:1fr;gap:16px;margin-top:16px;align-items:start}
+@media(min-width:760px){.altura-grid{grid-template-columns:300px 1fr}}
+.altura-grid img{width:100%;border-radius:12px;background:#f7f7f4;display:block}
+.altura-grid ul{margin:0 0 14px;padding-left:20px;line-height:1.5}
+.altura-grid li{margin-bottom:8px}
+table.altura-tabla{width:100%;border-collapse:collapse;margin-top:14px;font-size:.95rem}
+table.altura-tabla th{background:#232323;color:#fff;padding:8px 6px;text-align:center}
+table.altura-tabla td{padding:7px 6px;text-align:center;border-bottom:1px solid #e3e3da}
+table.altura-tabla tr:nth-child(even) td{background:#eef0e9}
+.altura-ej{background:#f7f6f1;border-left:4px solid #f5c500;padding:12px 14px;margin-top:14px;line-height:1.5}
+
+.table-wrap table.ficha-cmp{width:100%;border-collapse:collapse;table-layout:fixed;min-width:580px;font-size:.88rem}
+.table-wrap table.ficha-cmp th{background:#232323;color:#fff;text-align:center;padding:8px 4px;font-size:.86rem;line-height:1.25}
+.table-wrap table.ficha-cmp td{padding:7px 4px;text-align:center;border-bottom:1px solid #e3e3da;border-left:1px solid #e8e8e0;line-height:1.3;overflow-wrap:break-word}
+.table-wrap table.ficha-cmp td:first-child{border-left:none;font-weight:700}
+.table-wrap table.ficha-cmp tr:nth-child(even) td{background:#eef0e9}
+.table-wrap table.ficha-cmp .fc-link{color:#141414;font-weight:700;text-decoration:underline}
+
+@media(max-width:640px){
+.table-wrap table.ficha-cmp{display:table}
+.table-wrap table.ficha-cmp tr{display:table-row;background:transparent !important;padding:0;border-top:0}
+.table-wrap table.ficha-cmp td{display:table-cell}
+.table-wrap table.ficha-cmp th{display:table-cell}
+.table-wrap table.ficha-cmp td::before{content:none;display:none}
+table.altura-tabla{display:table}
+table.altura-tabla tr{display:table-row;background:transparent !important;padding:0;border-top:0}
+table.altura-tabla td{display:table-cell}
+table.altura-tabla th{display:table-cell}
+table.altura-tabla td::before{content:none;display:none}
+}
+
+.modelos-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:16px}
+@media(min-width:900px){.modelos-grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1200px){.modelos-grid{grid-template-columns:repeat(4,1fr)}}
+.modelo-card{background:#fff;border:1px solid #e6e6dc;border-radius:11px;overflow:hidden}
+.modelo-card .mc-head{background:#232323;color:#fff;padding:7px 10px;line-height:1.2}
+.modelo-card .mc-head b{display:block;font-size:.9rem}
+.modelo-card .mc-head span{color:#f5c500;font-weight:700;font-size:.8rem}
+.modelo-card .mc-specs{display:grid;grid-template-columns:1fr 1fr;gap:5px 8px;padding:8px 10px}
+.modelo-card .mc-specs i{display:block;font-style:normal;font-size:.6rem;letter-spacing:.05em;text-transform:uppercase;color:#8a8a7c}
+.modelo-card .mc-specs b{font-size:.83rem;font-weight:600}
+.modelo-card .mc-link{display:block;padding:0 10px 8px;font-size:.8rem;font-weight:700;color:#141414;text-decoration:underline}
 </style>
 <link rel="canonical" href="https://solanoescaleras.com/acero.html">
 <meta property="og:type" content="website">
@@ -370,7 +431,7 @@ body{font-size:15px}
 <section style="padding-top:34px;padding-bottom:0"><div class="wrap">
   <div class="kicker">Línea BFPR · Acero</div>
   <h2>Escaleras de acero con plataforma</h2>
-  <p class="sub">La línea de batalla para CEDIS y almacenes de alto tráfico: acero al carbón, plataforma de 60 × 60 cm y el freno a tu elección, en rueda o de pedal. Toca cualquier modelo para ver su ficha completa; la tabla trae la línea entera, de 0.75 a 5.50 m.</p>
+  <p class="sub">La línea de batalla para CEDIS y almacenes de alto tráfico: acero al carbón, plataforma de 60 × 60 cm y el freno a tu elección: total en ruedas, de resorte (hasta 2.00 m) o de pedal (hasta 3.50 m). Toca cualquier modelo para ver su ficha completa; la tabla trae la línea entera, de 0.75 a 5.50 m.</p>
   <p style="margin-top:14px"><a class="btn btn-wa" href="https://wa.me/525515116648?text=Hola%2C%20quiero%20cotizar%20una%20escalera%20de%20acero." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true" style="flex:none"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Cotiza vía WhatsApp</a>
   <a class="btn btn-ghost" href="https://wa.me/525515116648" target="_blank" rel="noopener">WhatsApp 55 1511 6648</a></p>
 </div></section>
@@ -444,7 +505,7 @@ body{font-size:15px}
             <li><b>Peldaños y canales:</b> peldaños planos de lámina de acero cal. 14 con relieve antideslizante, ancho efectivo de 13.5 cm.</li>
             <li><b>Plataforma superior:</b> 60 × 60 cm de lámina de acero antiderrapante cal. 14 (aprox. 1.90 mm), con relieve tipo diamante.</li>
             <li><b>Pasamanos y barandillas:</b> tubos circulares de acero de 25 mm céd. 30 en ambos lados, fijados con tornillería de acero galvanizado.</li>
-            <li><b>Ruedas:</b> 2 delanteras de poliuretano rojo giratorias de Ø101.6 mm con freno y 2 traseras de poliuretano rojo de Ø101.6 mm unidireccionales. <b>Freno a tu elección:</b> manual en las ruedas delanteras o freno de pedal — el de pedal está disponible en todas las alturas.</li>
+            <li><b>Ruedas:</b> 2 delanteras de poliuretano rojo giratorias de Ø101.6 mm con freno y 2 traseras de poliuretano rojo de Ø101.6 mm unidireccionales. <b>Freno a tu elección:</b> total en ruedas, de resorte o de pedal.</li>
             <li><b>Fijaciones y acabado:</b> tornillería galvanizada hexagonal contra óxido y corrosión; pintura en pintura alquidálica anticorrosiva color gris.</li>
           </ul>
           <h4>Cumplimiento y garantía</h4>
@@ -456,19 +517,7 @@ body{font-size:15px}
   </div>
 
   <div class="table-wrap ficha-table" role="region" aria-label="Tabla de modelos de acero">
-    <table>
-      <thead><tr><th>Modelo</th><th>Altura plataforma</th><th>Altura total</th><th>Peldaños</th><th>Base (ancho × largo)</th><th>Peso aprox.</th><th>Capacidad</th><th>Precio desde</th><th></th></tr></thead>
-      <tbody>
-        <tr><td data-l="Modelo"><span class="code">ACERO 1.25</span></td><td data-l="Altura plataforma"><strong>1.25 m</strong></td><td data-l="Altura total">2.15 m</td><td data-l="Peldaños">4 + tarima</td><td data-l="Base">0.80 × 1.35 m</td><td data-l="Peso">61 kg</td><td data-l="Capacidad">200 kg</td><td data-l="Precio desde" class="price-cell">Desde $15,823.26<small>+ IVA</small></td><td data-l="Acción"><button class="btn btn-yellow btn-model" data-model="ACERO 1.25" data-altura="1.25 m" data-linea="acero">Cotizar este modelo →</button></td></tr>
-        <tr><td data-l="Modelo"><span class="code">ACERO 1.50</span></td><td data-l="Altura plataforma"><strong>1.50 m</strong></td><td data-l="Altura total">2.40 m</td><td data-l="Peldaños">5 + tarima</td><td data-l="Base">0.80 × 1.50 m</td><td data-l="Peso">66 kg</td><td data-l="Capacidad">200 kg</td><td data-l="Precio desde" class="price-cell">Desde $16,410.37<small>+ IVA</small></td><td data-l="Acción"><button class="btn btn-yellow btn-model" data-model="ACERO 1.50" data-altura="1.50 m" data-linea="acero">Cotizar este modelo →</button></td></tr>
-        <tr><td data-l="Modelo"><span class="code">ACERO 1.75 · FRENO DE PEDAL</span></td><td data-l="Altura plataforma"><strong>1.75 m</strong></td><td data-l="Altura total">2.65 m</td><td data-l="Peldaños">6 + tarima</td><td data-l="Base">0.80 × 1.75 m</td><td data-l="Peso">72 kg</td><td data-l="Capacidad">200 kg</td><td data-l="Precio desde" class="price-cell">Desde $16,969.98<small>+ IVA</small></td><td data-l="Acción"><button class="btn btn-yellow btn-model" data-model="ACERO 1.75 FRENO DE PEDAL" data-altura="1.75 m" data-linea="acero">Cotizar este modelo →</button></td></tr>
-        <tr><td data-l="Modelo"><span class="code">ACERO 2.00</span></td><td data-l="Altura plataforma"><strong>2.00 m</strong></td><td data-l="Altura total">2.90 m</td><td data-l="Peldaños">7 + tarima</td><td data-l="Base">0.80 × 2.00 m</td><td data-l="Peso">94 kg</td><td data-l="Capacidad">200 kg</td><td data-l="Precio desde" class="price-cell">Desde $17,988.10<small>+ IVA</small></td><td data-l="Acción"><button class="btn btn-yellow btn-model" data-model="ACERO 2.00" data-altura="2.00 m" data-linea="acero">Cotizar este modelo →</button></td></tr>
-        <tr><td data-l="Modelo"><span class="code">ACERO 2.50</span></td><td data-l="Altura plataforma"><strong>2.50 m</strong></td><td data-l="Altura total">3.40 m</td><td data-l="Peldaños">9 + tarima</td><td data-l="Base">0.85 × 2.30 m</td><td data-l="Peso">111 kg</td><td data-l="Capacidad">200 kg</td><td data-l="Precio desde" class="price-cell">Desde $20,250.22<small>+ IVA</small></td><td data-l="Acción"><button class="btn btn-yellow btn-model" data-model="ACERO 2.50" data-altura="2.50 m" data-linea="acero">Cotizar este modelo →</button></td></tr>
-        <tr><td data-l="Modelo"><span class="code">ACERO 3.25</span></td><td data-l="Altura plataforma"><strong>3.25 m</strong></td><td data-l="Altura total">4.15 m</td><td data-l="Peldaños">12 + tarima</td><td data-l="Base">0.85 × 2.75 m</td><td data-l="Peso">193 kg</td><td data-l="Capacidad">200 kg</td><td data-l="Precio desde" class="price-cell">Desde $26,002.25<small>+ IVA</small></td><td data-l="Acción"><button class="btn btn-yellow btn-model" data-model="ACERO 3.25" data-altura="3.25 m" data-linea="acero">Cotizar este modelo →</button></td></tr>
-        <tr><td data-l="Modelo"><span class="code">ACERO 3.50</span></td><td data-l="Altura plataforma"><strong>3.50 m</strong></td><td data-l="Altura total">4.40 m</td><td data-l="Peldaños">13 + tarima</td><td data-l="Base">1.10 × 2.90 m</td><td data-l="Peso">209 kg</td><td data-l="Capacidad">200 kg</td><td data-l="Precio desde" class="price-cell">Desde $27,367.30<small>+ IVA</small></td><td data-l="Acción"><button class="btn btn-yellow btn-model" data-model="ACERO 3.50" data-altura="3.50 m" data-linea="acero">Cotizar este modelo →</button></td></tr>
-        <tr><td data-l="Modelo"><span class="code">ACERO 4.50</span></td><td data-l="Altura plataforma"><strong>4.50 m</strong></td><td data-l="Altura total">5.40 m</td><td data-l="Peldaños">17 + tarima</td><td data-l="Base">1.10 × 3.50 m</td><td data-l="Peso">261 kg</td><td data-l="Capacidad">200 kg</td><td data-l="Precio desde" class="price-cell">Desde $35,828.77<small>+ IVA</small></td><td data-l="Acción"><button class="btn btn-yellow btn-model" data-model="ACERO 4.50" data-altura="4.50 m" data-linea="acero">Cotizar este modelo →</button></td></tr>
-      </tbody>
-    </table>
+    <div class="modelos-grid"><div class="modelo-card"><div class="mc-head"><b>ACERO 0.75</b><span>$11,552.26 + IVA</span></div><div class="mc-specs"><div><i>Plataforma</i><b>0.75 m</b></div><div><i>Altura total</i><b>1.65 m</b></div><div><i>Peldaños</i><b>2 + tarima</b></div><div><i>Base</i><b>—</b></div><div><i>Peso</i><b>42 kg</b></div><div><i>Capacidad</i><b>200 kg</b></div></div></div><div class="modelo-card"><div class="mc-head"><b>ACERO 1.00</b><span>$13,954.89 + IVA</span></div><div class="mc-specs"><div><i>Plataforma</i><b>1.00 m</b></div><div><i>Altura total</i><b>1.80 m</b></div><div><i>Peldaños</i><b>3 + tarima</b></div><div><i>Base</i><b>0.80 × 1.20 m</b></div><div><i>Peso</i><b>48 kg</b></div><div><i>Capacidad</i><b>200 kg</b></div></div></div><div class="modelo-card"><div class="mc-head"><b>ACERO 1.25</b><span>$15,823.26 + IVA</span></div><div class="mc-specs"><div><i>Plataforma</i><b>1.25 m</b></div><div><i>Altura total</i><b>2.15 m</b></div><div><i>Peldaños</i><b>4 + tarima</b></div><div><i>Base</i><b>0.80 × 1.35 m</b></div><div><i>Peso</i><b>61 kg</b></div><div><i>Capacidad</i><b>200 kg</b></div></div><a class="mc-link" href="#" data-open-model-acero="a125">Ver ficha →</a></div><div class="modelo-card"><div class="mc-head"><b>ACERO 1.50</b><span>$16,410.37 + IVA</span></div><div class="mc-specs"><div><i>Plataforma</i><b>1.50 m</b></div><div><i>Altura total</i><b>2.40 m</b></div><div><i>Peldaños</i><b>5 + tarima</b></div><div><i>Base</i><b>0.80 × 1.50 m</b></div><div><i>Peso</i><b>66 kg</b></div><div><i>Capacidad</i><b>200 kg</b></div></div><a class="mc-link" href="#" data-open-model-acero="a150">Ver ficha →</a></div><div class="modelo-card"><div class="mc-head"><b>ACERO 1.75</b><span>$16,969.98 + IVA</span></div><div class="mc-specs"><div><i>Plataforma</i><b>1.75 m</b></div><div><i>Altura total</i><b>2.65 m</b></div><div><i>Peldaños</i><b>6 + tarima</b></div><div><i>Base</i><b>0.80 × 1.75 m</b></div><div><i>Peso</i><b>72 kg</b></div><div><i>Capacidad</i><b>200 kg</b></div></div><a class="mc-link" href="#" data-open-model-acero="a175">Ver ficha →</a></div><div class="modelo-card"><div class="mc-head"><b>ACERO 2.00</b><span>$17,988.10 + IVA</span></div><div class="mc-specs"><div><i>Plataforma</i><b>2.00 m</b></div><div><i>Altura total</i><b>2.90 m</b></div><div><i>Peldaños</i><b>7 + tarima</b></div><div><i>Base</i><b>0.80 × 2.00 m</b></div><div><i>Peso</i><b>94 kg</b></div><div><i>Capacidad</i><b>200 kg</b></div></div><a class="mc-link" href="#" data-open-model-acero="a200">Ver ficha →</a></div><div class="modelo-card"><div class="mc-head"><b>ACERO 2.25</b><span>$19,096.29 + IVA</span></div><div class="mc-specs"><div><i>Plataforma</i><b>2.25 m</b></div><div><i>Altura total</i><b>3.15 m</b></div><div><i>Peldaños</i><b>8 + tarima</b></div><div><i>Base</i><b>—</b></div><div><i>Peso</i><b>97 kg</b></div><div><i>Capacidad</i><b>200 kg</b></div></div></div><div class="modelo-card"><div class="mc-head"><b>ACERO 2.50</b><span>$20,250.22 + IVA</span></div><div class="mc-specs"><div><i>Plataforma</i><b>2.50 m</b></div><div><i>Altura total</i><b>3.40 m</b></div><div><i>Peldaños</i><b>9 + tarima</b></div><div><i>Base</i><b>0.85 × 2.30 m</b></div><div><i>Peso</i><b>111 kg</b></div><div><i>Capacidad</i><b>200 kg</b></div></div><a class="mc-link" href="#" data-open-model-acero="a250">Ver ficha →</a></div><div class="modelo-card"><div class="mc-head"><b>ACERO 2.75</b><span>$22,428.79 + IVA</span></div><div class="mc-specs"><div><i>Plataforma</i><b>2.75 m</b></div><div><i>Altura total</i><b>3.65 m</b></div><div><i>Peldaños</i><b>10 + tarima</b></div><div><i>Base</i><b>—</b></div><div><i>Peso</i><b>155 kg</b></div><div><i>Capacidad</i><b>200 kg</b></div></div></div><div class="modelo-card"><div class="mc-head"><b>ACERO 3.00</b><span>$24,616.10 + IVA</span></div><div class="mc-specs"><div><i>Plataforma</i><b>3.00 m</b></div><div><i>Altura total</i><b>3.90 m</b></div><div><i>Peldaños</i><b>11 + tarima</b></div><div><i>Base</i><b>0.85 × 2.60 m</b></div><div><i>Peso</i><b>171 kg</b></div><div><i>Capacidad</i><b>200 kg</b></div></div></div><div class="modelo-card"><div class="mc-head"><b>ACERO 3.25</b><span>$26,002.25 + IVA</span></div><div class="mc-specs"><div><i>Plataforma</i><b>3.25 m</b></div><div><i>Altura total</i><b>4.15 m</b></div><div><i>Peldaños</i><b>12 + tarima</b></div><div><i>Base</i><b>0.85 × 2.75 m</b></div><div><i>Peso</i><b>193 kg</b></div><div><i>Capacidad</i><b>200 kg</b></div></div><a class="mc-link" href="#" data-open-model-acero="a325">Ver ficha →</a></div><div class="modelo-card"><div class="mc-head"><b>ACERO 3.50</b><span>$27,367.30 + IVA</span></div><div class="mc-specs"><div><i>Plataforma</i><b>3.50 m</b></div><div><i>Altura total</i><b>4.40 m</b></div><div><i>Peldaños</i><b>13 + tarima</b></div><div><i>Base</i><b>1.10 × 2.90 m</b></div><div><i>Peso</i><b>209 kg</b></div><div><i>Capacidad</i><b>200 kg</b></div></div><a class="mc-link" href="#" data-open-model-acero="a350">Ver ficha →</a></div><div class="modelo-card"><div class="mc-head"><b>ACERO 3.75</b><span>$28,777.08 + IVA</span></div><div class="mc-specs"><div><i>Plataforma</i><b>3.75 m</b></div><div><i>Altura total</i><b>4.65 m</b></div><div><i>Peldaños</i><b>14 + tarima</b></div><div><i>Base</i><b>—</b></div><div><i>Peso</i><b>225 kg</b></div><div><i>Capacidad</i><b>200 kg</b></div></div></div><div class="modelo-card"><div class="mc-head"><b>ACERO 4.00</b><span>$29,734.93 + IVA</span></div><div class="mc-specs"><div><i>Plataforma</i><b>4.00 m</b></div><div><i>Altura total</i><b>4.90 m</b></div><div><i>Peldaños</i><b>15 + tarima</b></div><div><i>Base</i><b>1.10 × 3.20 m</b></div><div><i>Peso</i><b>237 kg</b></div><div><i>Capacidad</i><b>200 kg</b></div></div></div><div class="modelo-card"><div class="mc-head"><b>ACERO 4.25</b><span>$33,075.70 + IVA</span></div><div class="mc-specs"><div><i>Plataforma</i><b>4.25 m</b></div><div><i>Altura total</i><b>5.15 m</b></div><div><i>Peldaños</i><b>16 + tarima</b></div><div><i>Base</i><b>1.10 × 3.35 m</b></div><div><i>Peso</i><b>249 kg</b></div><div><i>Capacidad</i><b>200 kg</b></div></div></div><div class="modelo-card"><div class="mc-head"><b>ACERO 4.50</b><span>$35,828.77 + IVA</span></div><div class="mc-specs"><div><i>Plataforma</i><b>4.50 m</b></div><div><i>Altura total</i><b>5.40 m</b></div><div><i>Peldaños</i><b>17 + tarima</b></div><div><i>Base</i><b>1.10 × 3.50 m</b></div><div><i>Peso</i><b>261 kg</b></div><div><i>Capacidad</i><b>200 kg</b></div></div><a class="mc-link" href="#" data-open-model-acero="a450">Ver ficha →</a></div><div class="modelo-card"><div class="mc-head"><b>ACERO 4.75</b><span>$37,354.79 + IVA</span></div><div class="mc-specs"><div><i>Plataforma</i><b>4.75 m</b></div><div><i>Altura total</i><b>5.65 m</b></div><div><i>Peldaños</i><b>18 + tarima</b></div><div><i>Base</i><b>—</b></div><div><i>Peso</i><b>273 kg</b></div><div><i>Capacidad</i><b>200 kg</b></div></div></div><div class="modelo-card"><div class="mc-head"><b>ACERO 5.00</b><span>$38,880.31 + IVA</span></div><div class="mc-specs"><div><i>Plataforma</i><b>5.00 m</b></div><div><i>Altura total</i><b>5.90 m</b></div><div><i>Peldaños</i><b>19 + tarima</b></div><div><i>Base</i><b>—</b></div><div><i>Peso</i><b>285 kg</b></div><div><i>Capacidad</i><b>200 kg</b></div></div></div><div class="modelo-card"><div class="mc-head"><b>ACERO 5.25</b><span>$41,082.66 + IVA</span></div><div class="mc-specs"><div><i>Plataforma</i><b>5.25 m</b></div><div><i>Altura total</i><b>—</b></div><div><i>Peldaños</i><b>—</b></div><div><i>Base</i><b>—</b></div><div><i>Peso</i><b>—</b></div><div><i>Capacidad</i><b>200 kg</b></div></div></div><div class="modelo-card"><div class="mc-head"><b>ACERO 5.50</b><span>$43,285.09 + IVA</span></div><div class="mc-specs"><div><i>Plataforma</i><b>5.50 m</b></div><div><i>Altura total</i><b>6.40 m</b></div><div><i>Peldaños</i><b>21 + tarima</b></div><div><i>Base</i><b>—</b></div><div><i>Peso</i><b>309 kg</b></div><div><i>Capacidad</i><b>200 kg</b></div></div></div></div>
   </div>
   
 
@@ -490,6 +539,73 @@ body{font-size:15px}
     <a class="btn btn-ghost" href="index.html#contacto">Contacto y ubicación</a></p>
   </div>
 </div></section>
+
+
+<section style="padding-top:8px"><div class="wrap">
+  <h2>Cómo seleccionar la altura de tu escalera</h2>
+  <p>La medida de cada modelo es la <b>altura a la plataforma</b>: el nivel donde quedan los pies de la persona. Para elegir bien se usan tres medidas, como se ve en la imagen:</p>
+  <div class="altura-grid">
+    <img src="img/diagrama-medidas.jpg" alt="Ejemplo de medidas: plataforma 2.00 m, altura total 2.90 m, alcance 3.70 m">
+    <div>
+      <ul>
+        <li><b>Altura a la plataforma:</b> donde quedan tus pies al trabajar. Es la medida del modelo (en el ejemplo: 2.00 m).</li>
+        <li><b>Altura total de la escalera:</b> la plataforma más el barandal de 0.90 m. Revisa que quepa bajo tu techo y entre tus racks (en el ejemplo: 2.90 m).</li>
+        <li><b>Altura a alcanzar:</b> la plataforma más 1.70 m, el alcance promedio de una persona de pie sobre la plataforma (en el ejemplo: 3.70 m).</li>
+      </ul>
+      <h3>En 3 pasos</h3>
+      <ul>
+        <li><b>Paso 1:</b> mide el punto más alto que necesitas alcanzar: la parte alta de tu rack, anaquel o máquina.</li>
+        <li><b>Paso 2:</b> réstale 1.70 m: esa es la altura de plataforma que necesitas.</li>
+        <li><b>Paso 3:</b> elige ese modelo o el siguiente hacia arriba, y confirma que la altura total quepa en tu espacio.</li>
+      </ul>
+      <div class="altura-ej"><b>Ejemplo con la imagen:</b> necesitas alcanzar mercancía a 3.70 m → 3.70 − 1.70 = <b>plataforma de 2.00 m</b>. Ese modelo mide 2.90 m de altura total y te deja trabajar con las manos a 3.70 m.</div>
+    </div>
+  </div>
+  <table class="altura-tabla"><tr><th>Altura a plataforma</th><th>Altura total</th><th>Altura a alcanzar</th></tr>
+  <tr><td><b>1.00 m</b></td><td>1.90 m</td><td>2.70 m</td></tr>
+  <tr><td><b>1.50 m</b></td><td>2.40 m</td><td>3.20 m</td></tr>
+  <tr><td><b>2.00 m</b></td><td>2.90 m</td><td>3.70 m</td></tr>
+  <tr><td><b>2.50 m</b></td><td>3.40 m</td><td>4.20 m</td></tr>
+  <tr><td><b>3.00 m</b></td><td>3.90 m</td><td>4.70 m</td></tr>
+  <tr><td><b>3.50 m</b></td><td>4.40 m</td><td>5.20 m</td></tr>
+  <tr><td><b>4.00 m</b></td><td>4.90 m</td><td>5.70 m</td></tr>
+  </table>
+</div></section>
+<section style="padding-top:8px"><div class="wrap">
+  <h2>Sistemas de freno</h2>
+  <p>Al cotizar, eliges el sistema que más te convenga. Cada escalera de acero se fabrica con el freno a tu elección: el total en ruedas en todas las alturas, el de resorte hasta 2.00 m y el de pedal hasta 3.50 m.</p>
+  <div class="frenos-grid">
+    <div class="freno-card">
+      <img src="img/freno-total-m.jpg" alt="Rueda con freno total">
+      <div class="fc-body"><h3>Freno total en ruedas</h3>
+      <p>Palanca en las ruedas delanteras que bloquea el rodado y el giro: la escalera queda totalmente fija.</p>
+      <span class="fc-tag">Aluminio y acero</span></div>
+    </div>
+    <div class="freno-card">
+      <img src="img/freno-pedal-m.jpg" alt="Mecanismo de freno de pedal">
+      <div class="fc-body"><h3>Freno de pedal</h3>
+      <p>Pedal central: lo pisas y la escalera se asienta sobre sus topes; lo levantas y rueda libre. Disponible solo en modelos hasta 3.50 m de plataforma.</p>
+      <span class="fc-tag">Solo acero</span></div>
+    </div>
+    <div class="freno-card">
+      <img src="img/freno-resorte-m.jpg" alt="Rueda con freno de resorte">
+      <div class="fc-body"><h3>Freno de resorte</h3>
+      <p>Al subirte, tu peso vence el resorte y la escalera se apoya en los topes; sin peso, se mueve libre. Disponible solo en modelos hasta 2.00 m de plataforma.</p>
+      <span class="fc-tag">Aluminio y acero</span></div>
+    </div>
+  </div>
+</div></section>
+<div style="background:var(--surface-yellow,#fff8d6);border-top:1.5px solid #f0d24a;border-bottom:1.5px solid #f0d24a">
+  <div class="wrap" style="padding:20px 0">
+    <b style="font-size:1.15rem">¿Tienes dudas? Empieza por aquí:</b>
+    <div class="guias-cards">
+      <a class="guia-card gc-gray" href="preguntas-frecuentes.html"><span class="gc-t">Preguntas frecuentes</span><span class="gc-s">Medidas, precios, envíos y garantía</span><span class="gc-a">→</span></a>
+      <a class="guia-card gc-yellow" href="escalera-tipo-avion.html"><span class="gc-t">Guía: escalera tipo avión</span><span class="gc-s">Qué es, cómo se mide y cuánto cuesta</span><span class="gc-a">→</span></a>
+      <a class="guia-card gc-dark" href="escaleras-industriales.html"><span class="gc-t">Guía: escaleras industriales</span><span class="gc-s">Tipos, usos y cómo elegir la tuya</span><span class="gc-a">→</span></a>
+    </div>
+  </div>
+</div>
+
 <footer><div class="wrap">
   <span><strong>ESCALERAS SOLANO</strong> · Fabricantes de escaleras para uso comercial e industrial · +55 años</span>
   <span>Av. Andrés Molina Enríquez 907, Iztapalapa, CDMX · 55 2890 6207 · WhatsApp 55 1511 6648 · Horario 9:00–18:00 · Envíos a todo México · Instagram <a href="https://www.instagram.com/escaleras_solano" target="_blank" rel="noopener" style="font-weight:700;color:var(--ink)">@escaleras_solano</a></span>
@@ -508,7 +624,7 @@ body{font-size:15px}
 var MODELS_ACERO={
  "a125":{title:"ACERO 1.25",specs:"Plataforma 1.25 m · Altura total 2.15 m · 4 peldaños + tarima · Base 0.80 × 1.35 m · Capacidad 200 kg · Desde $15,823.26 + IVA",model:"ACERO 1.25",altura:"1.25 m",views:[["principal","img/foto-14m.jpg"]]},
  "a150":{title:"ACERO 1.50",specs:"Plataforma 1.50 m · Altura total 2.40 m · 5 peldaños + tarima · Base 0.80 × 1.50 m · Capacidad 200 kg · Desde $16,410.37 + IVA",model:"ACERO 1.50",altura:"1.50 m",views:[["principal","img/foto-15m.jpg"]]},
- "a175":{title:"ACERO 1.75 · FRENO DE PEDAL",specs:"Plataforma 1.75 m · Altura total 2.65 m · 6 peldaños + tarima · Base 0.80 × 1.75 m · Peso aprox. 72 kg · Capacidad 200 kg · También se fabrica con freno manual en rueda · Desde $16,969.98 + IVA",model:"ACERO 1.75 FRENO DE PEDAL",altura:"1.75 m",views:[["principal","img/foto-16m.jpg"],["en bodega","img/foto-42m.jpg"],["detalle de pedal","img/foto-43m.jpg"]]},
+ "a175":{title:"ACERO 1.75 · FRENO DE PEDAL",specs:"Plataforma 1.75 m · Altura total 2.65 m · 6 peldaños + tarima · Base 0.80 × 1.75 m · Peso aprox. 72 kg · Capacidad 200 kg · También se fabrica con freno total en ruedas o de resorte · Desde $16,969.98 + IVA",model:"ACERO 1.75 FRENO DE PEDAL",altura:"1.75 m",views:[["principal","img/foto-16m.jpg"],["en bodega","img/foto-42m.jpg"],["detalle de pedal","img/foto-43m.jpg"]]},
  "a200":{title:"ACERO 2.00",specs:"Plataforma 2.00 m · Altura total 2.90 m · 7 peldaños + tarima · Base 0.80 × 2.00 m · Capacidad 200 kg · Desde $17,988.10 + IVA",model:"ACERO 2.00",altura:"2.00 m",views:[["principal","img/foto-17m.jpg"]]},
  "a250":{title:"ACERO 2.50",specs:"Plataforma 2.50 m · Altura total 3.40 m · 9 peldaños + tarima · Base 0.85 × 2.30 m · Capacidad 200 kg · Desde $20,250.22 + IVA",model:"ACERO 2.50",altura:"2.50 m",views:[["en estudio","img/foto-56m.jpg"],["en el taller","img/foto-18m.jpg"]]},
  "a325":{title:"ACERO 3.25",specs:"Plataforma 3.25 m · Altura total 4.15 m · 12 peldaños + tarima · Base 0.85 × 2.75 m · Capacidad 200 kg · Desde $26,002.25 + IVA",model:"ACERO 3.25",altura:"3.25 m",views:[["principal","img/foto-19m.jpg"]]},
@@ -516,14 +632,14 @@ var MODELS_ACERO={
  "a450":{title:"ACERO 4.50",specs:"Plataforma 4.50 m · Altura total 5.40 m · 17 peldaños + tarima · Base 1.10 × 3.50 m · Capacidad 200 kg · Desde $35,828.77 + IVA",model:"ACERO 4.50",altura:"4.50 m",views:[["principal","img/foto-21m.jpg"]]}
 };
 var FICHA_ACERO={
- "a125":[["Precio","Desde $15,823.26 + IVA · sujeto a cambio"],["Material","Acero al carbón"],["Altura de plataforma","1.25 m"],["Altura total","2.15 m"],["Peldaños","4 + tarima"],["Base","0.80 × 1.35 m"],["Peso aproximado","61 kg"],["Capacidad de carga","200 kg"],["Plataforma superior","60 × 60 cm · lámina cal. 14"],["Freno","A elección: en rueda o de pedal"]],
- "a150":[["Precio","Desde $16,410.37 + IVA · sujeto a cambio"],["Material","Acero al carbón"],["Altura de plataforma","1.50 m"],["Altura total","2.40 m"],["Peldaños","5 + tarima"],["Base","0.80 × 1.50 m"],["Peso aproximado","66 kg"],["Capacidad de carga","200 kg"],["Plataforma superior","60 × 60 cm · lámina cal. 14"],["Freno","A elección: en rueda o de pedal"]],
- "a175":[["Precio","Desde $16,969.98 + IVA · sujeto a cambio"],["Material","Acero al carbón"],["Altura de plataforma","1.75 m"],["Altura total","2.65 m"],["Peldaños","6 + tarima"],["Base","0.80 × 1.75 m"],["Peso aproximado","72 kg"],["Capacidad de carga","200 kg"],["Plataforma superior","60 × 60 cm · lámina cal. 14"],["Freno","A elección: en rueda o de pedal"]],
- "a200":[["Precio","Desde $17,988.10 + IVA · sujeto a cambio"],["Material","Acero al carbón"],["Altura de plataforma","2.00 m"],["Altura total","2.90 m"],["Peldaños","7 + tarima"],["Base","0.80 × 2.00 m"],["Peso aproximado","94 kg"],["Capacidad de carga","200 kg"],["Plataforma superior","60 × 60 cm · lámina cal. 14"],["Freno","A elección: en rueda o de pedal"]],
- "a250":[["Precio","Desde $20,250.22 + IVA · sujeto a cambio"],["Material","Acero al carbón"],["Altura de plataforma","2.50 m"],["Altura total","3.40 m"],["Peldaños","9 + tarima"],["Base","0.85 × 2.30 m"],["Peso aproximado","111 kg"],["Capacidad de carga","200 kg"],["Plataforma superior","60 × 60 cm · lámina cal. 14"],["Freno","A elección: en rueda o de pedal"]],
- "a325":[["Precio","Desde $26,002.25 + IVA · sujeto a cambio"],["Material","Acero al carbón"],["Altura de plataforma","3.25 m"],["Altura total","4.15 m"],["Peldaños","12 + tarima"],["Base","0.85 × 2.75 m"],["Peso aproximado","193 kg"],["Capacidad de carga","200 kg"],["Plataforma superior","60 × 60 cm · lámina cal. 14"],["Freno","A elección: en rueda o de pedal"]],
- "a350":[["Precio","Desde $27,367.30 + IVA · sujeto a cambio"],["Material","Acero al carbón"],["Altura de plataforma","3.50 m"],["Altura total","4.40 m"],["Peldaños","13 + tarima"],["Base","1.10 × 2.90 m"],["Peso aproximado","209 kg"],["Capacidad de carga","200 kg"],["Plataforma superior","60 × 60 cm · lámina cal. 14"],["Freno","A elección: en rueda o de pedal"]],
- "a450":[["Precio","Desde $35,828.77 + IVA · sujeto a cambio"],["Material","Acero al carbón"],["Altura de plataforma","4.50 m"],["Altura total","5.40 m"],["Peldaños","17 + tarima"],["Base","1.10 × 3.50 m"],["Peso aproximado","261 kg"],["Capacidad de carga","200 kg"],["Plataforma superior","60 × 60 cm · lámina cal. 14"],["Freno","A elección: en rueda o de pedal"]]
+ "a125":[["Precio","Desde $15,823.26 + IVA · sujeto a cambio"],["Material","Acero al carbón"],["Altura de plataforma","1.25 m"],["Altura total","2.15 m"],["Peldaños","4 + tarima"],["Base","0.80 × 1.35 m"],["Peso aproximado","61 kg"],["Capacidad de carga","200 kg"],["Plataforma superior","60 × 60 cm · lámina cal. 14"],["Freno","A elección: total en ruedas, de resorte o de pedal"]],
+ "a150":[["Precio","Desde $16,410.37 + IVA · sujeto a cambio"],["Material","Acero al carbón"],["Altura de plataforma","1.50 m"],["Altura total","2.40 m"],["Peldaños","5 + tarima"],["Base","0.80 × 1.50 m"],["Peso aproximado","66 kg"],["Capacidad de carga","200 kg"],["Plataforma superior","60 × 60 cm · lámina cal. 14"],["Freno","A elección: total en ruedas, de resorte o de pedal"]],
+ "a175":[["Precio","Desde $16,969.98 + IVA · sujeto a cambio"],["Material","Acero al carbón"],["Altura de plataforma","1.75 m"],["Altura total","2.65 m"],["Peldaños","6 + tarima"],["Base","0.80 × 1.75 m"],["Peso aproximado","72 kg"],["Capacidad de carga","200 kg"],["Plataforma superior","60 × 60 cm · lámina cal. 14"],["Freno","A elección: total en ruedas, de resorte o de pedal"]],
+ "a200":[["Precio","Desde $17,988.10 + IVA · sujeto a cambio"],["Material","Acero al carbón"],["Altura de plataforma","2.00 m"],["Altura total","2.90 m"],["Peldaños","7 + tarima"],["Base","0.80 × 2.00 m"],["Peso aproximado","94 kg"],["Capacidad de carga","200 kg"],["Plataforma superior","60 × 60 cm · lámina cal. 14"],["Freno","A elección: total en ruedas, de resorte o de pedal"]],
+ "a250":[["Precio","Desde $20,250.22 + IVA · sujeto a cambio"],["Material","Acero al carbón"],["Altura de plataforma","2.50 m"],["Altura total","3.40 m"],["Peldaños","9 + tarima"],["Base","0.85 × 2.30 m"],["Peso aproximado","111 kg"],["Capacidad de carga","200 kg"],["Plataforma superior","60 × 60 cm · lámina cal. 14"],["Freno","A elección: total en ruedas o de pedal"]],
+ "a325":[["Precio","Desde $26,002.25 + IVA · sujeto a cambio"],["Material","Acero al carbón"],["Altura de plataforma","3.25 m"],["Altura total","4.15 m"],["Peldaños","12 + tarima"],["Base","0.85 × 2.75 m"],["Peso aproximado","193 kg"],["Capacidad de carga","200 kg"],["Plataforma superior","60 × 60 cm · lámina cal. 14"],["Freno","A elección: total en ruedas o de pedal"]],
+ "a350":[["Precio","Desde $27,367.30 + IVA · sujeto a cambio"],["Material","Acero al carbón"],["Altura de plataforma","3.50 m"],["Altura total","4.40 m"],["Peldaños","13 + tarima"],["Base","1.10 × 2.90 m"],["Peso aproximado","209 kg"],["Capacidad de carga","200 kg"],["Plataforma superior","60 × 60 cm · lámina cal. 14"],["Freno","A elección: total en ruedas o de pedal"]],
+ "a450":[["Precio","Desde $35,828.77 + IVA · sujeto a cambio"],["Material","Acero al carbón"],["Altura de plataforma","4.50 m"],["Altura total","5.40 m"],["Peldaños","17 + tarima"],["Base","1.10 × 3.50 m"],["Peso aproximado","261 kg"],["Capacidad de carga","200 kg"],["Plataforma superior","60 × 60 cm · lámina cal. 14"],["Freno","Total en ruedas"]]
 };
 var fichaModalAcero=document.getElementById('fichaModalAcero');
 var modalImgAcero=document.getElementById('modalImgAcero');

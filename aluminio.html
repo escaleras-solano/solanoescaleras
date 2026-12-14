@@ -292,6 +292,47 @@ footer strong{color:var(--ink)}
 .v360-cap span{color:var(--muted);font-size:.95rem}
 .v360-single{max-width:400px;margin:26px auto 0}
 @media(max-width:640px){.v360-grid{gap:12px}.v360-cap{padding:10px 12px 12px}.v360-cap b{font-size:.98rem}.v360-cap span{font-size:.88rem}}
+.guias-cards{display:grid;grid-template-columns:1fr;gap:12px;margin-top:14px}
+@media(min-width:760px){.guias-cards{grid-template-columns:repeat(3,1fr)}}
+.guia-card{display:flex;flex-direction:column;gap:2px;padding:16px 18px;border-radius:16px;text-decoration:none;position:relative;box-shadow:0 2px 10px rgba(0,0,0,.10);color:var(--ink)}
+.guia-card .gc-t{font-family:"Barlow Condensed";font-size:1.45rem;font-weight:700;text-transform:uppercase;letter-spacing:.02em;line-height:1.05;padding-right:26px}
+.guia-card .gc-s{font-size:.95rem;opacity:.85}
+.guia-card .gc-a{position:absolute;right:16px;top:12px;font-size:1.35rem;font-weight:800}
+.gc-gray{background:#eceee9}
+.gc-yellow{background:var(--yellow)}
+.gc-dark{background:var(--ink);color:#fff}
+
+.table-wrap table.ficha-cmp{width:100%;border-collapse:collapse;table-layout:fixed;min-width:580px;font-size:.88rem}
+.table-wrap table.ficha-cmp th{background:#232323;color:#fff;text-align:center;padding:8px 4px;font-size:.86rem;line-height:1.25}
+.table-wrap table.ficha-cmp td{padding:7px 4px;text-align:center;border-bottom:1px solid #e3e3da;border-left:1px solid #e8e8e0;line-height:1.3;overflow-wrap:break-word}
+.table-wrap table.ficha-cmp td:first-child{border-left:none;font-weight:700}
+.table-wrap table.ficha-cmp tr:nth-child(even) td{background:#eef0e9}
+.table-wrap table.ficha-cmp .fc-link{color:#141414;font-weight:700;text-decoration:underline}
+
+@media(max-width:640px){
+.table-wrap table.ficha-cmp{display:table}
+.table-wrap table.ficha-cmp tr{display:table-row;background:transparent !important;padding:0;border-top:0}
+.table-wrap table.ficha-cmp td{display:table-cell}
+.table-wrap table.ficha-cmp th{display:table-cell}
+.table-wrap table.ficha-cmp td::before{content:none;display:none}
+table.altura-tabla{display:table}
+table.altura-tabla tr{display:table-row;background:transparent !important;padding:0;border-top:0}
+table.altura-tabla td{display:table-cell}
+table.altura-tabla th{display:table-cell}
+table.altura-tabla td::before{content:none;display:none}
+}
+
+.modelos-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:16px}
+@media(min-width:900px){.modelos-grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1200px){.modelos-grid{grid-template-columns:repeat(4,1fr)}}
+.modelo-card{background:#fff;border:1px solid #e6e6dc;border-radius:11px;overflow:hidden}
+.modelo-card .mc-head{background:#232323;color:#fff;padding:7px 10px;line-height:1.2}
+.modelo-card .mc-head b{display:block;font-size:.9rem}
+.modelo-card .mc-head span{color:#f5c500;font-weight:700;font-size:.8rem}
+.modelo-card .mc-specs{display:grid;grid-template-columns:1fr 1fr;gap:5px 8px;padding:8px 10px}
+.modelo-card .mc-specs i{display:block;font-style:normal;font-size:.6rem;letter-spacing:.05em;text-transform:uppercase;color:#8a8a7c}
+.modelo-card .mc-specs b{font-size:.83rem;font-weight:600}
+.modelo-card .mc-link{display:block;padding:0 10px 8px;font-size:.8rem;font-weight:700;color:#141414;text-decoration:underline}
 </style>
 <link rel="canonical" href="https://solanoescaleras.com/aluminio.html">
 <meta property="og:type" content="website">
@@ -460,20 +501,7 @@ body{font-size:15px}
   </div>
 
   <div class="table-wrap ficha-table" role="region" aria-label="Tabla de modelos BFPR de aluminio">
-    <table>
-      <thead><tr><th>Modelo</th><th>Altura plataforma</th><th>Altura total c/ barandal</th><th>Peldaños</th><th>Base</th><th>Peso aprox.</th><th>Capacidad</th><th>Precio desde</th><th></th></tr></thead>
-      <tbody>
-        <tr><td data-l="Modelo"><img class="thumb" src="img/foto-06m.jpg" alt="Foto real de la escalera BFPR 1.00 ALUMINIO" loading="lazy"><span class="code">BFPR 1.00 ALUMINIO</span></td><td data-l="Altura plataforma"><strong>1.00 m</strong></td><td data-l="Altura total">1.90 m</td><td data-l="Peldaños">3 + tarima</td><td data-l="Base">0.80 × 1.20 m</td><td data-l="Peso">60 kg</td><td data-l="Capacidad">200 kg</td><td data-l="Precio desde" class="price-cell">Desde $13,475.00<small>+ IVA</small></td><td data-l="Acción"><button class="btn btn-yellow btn-model" data-model="BFPR 1.00 ALUMINIO" data-altura="1.00 m">Cotizar este modelo →</button></td></tr>
-        <tr><td data-l="Modelo"><img class="thumb" src="img/foto-07m.jpg" alt="Foto real de la escalera BFPR 1.25 ALUMINIO" loading="lazy"><span class="code">BFPR 1.25 ALUMINIO</span></td><td data-l="Altura plataforma"><strong>1.25 m</strong></td><td data-l="Altura total">2.15 m</td><td data-l="Peldaños">4 + tarima</td><td data-l="Base">0.80 × 1.30 m</td><td data-l="Peso">65 kg</td><td data-l="Capacidad">200 kg</td><td data-l="Precio desde" class="price-cell">Desde $15,917.85<small>+ IVA</small></td><td data-l="Acción"><button class="btn btn-yellow btn-model" data-model="BFPR 1.25 ALUMINIO" data-altura="1.25 m">Cotizar este modelo →</button></td></tr>
-        <tr><td data-l="Modelo"><img class="thumb" src="img/foto-08m.jpg" alt="Foto real de la escalera BFPR 1.50 ALUMINIO" loading="lazy"><span class="code">BFPR 1.50 ALUMINIO</span></td><td data-l="Altura plataforma"><strong>1.50 m</strong></td><td data-l="Altura total">2.40 m</td><td data-l="Peldaños">5 + tarima</td><td data-l="Base">0.80 × 1.40 m</td><td data-l="Peso">70 kg</td><td data-l="Capacidad">200 kg</td><td data-l="Precio desde" class="price-cell">Desde $18,051.75<small>+ IVA</small></td><td data-l="Acción"><button class="btn btn-yellow btn-model" data-model="BFPR 1.50 ALUMINIO" data-altura="1.50 m">Cotizar este modelo →</button></td></tr>
-        <tr><td data-l="Modelo"><img class="thumb" src="img/foto-03m.jpg" alt="Foto real de la escalera BFPR 2.00 ALUMINIO" loading="lazy"><span class="code">BFPR 2.00 ALUMINIO</span></td><td data-l="Altura plataforma"><strong>2.00 m</strong></td><td data-l="Altura total">2.90 m</td><td data-l="Peldaños">7 + tarima</td><td data-l="Base">0.80 × 1.50 m</td><td data-l="Peso">70 kg</td><td data-l="Capacidad">200 kg</td><td data-l="Precio desde" class="price-cell">Desde $21,987.54<small>+ IVA</small></td><td data-l="Acción"><button class="btn btn-yellow btn-model" data-model="BFPR 2.00 ALUMINIO" data-altura="2.00 m">Cotizar este modelo →</button></td></tr>
-        <tr><td data-l="Modelo"><img class="thumb" src="img/foto-09m.jpg" alt="Foto real de la escalera BFPR 2.25 ALUMINIO" loading="lazy"><span class="code">BFPR 2.25 ALUMINIO</span></td><td data-l="Altura plataforma"><strong>2.25 m</strong></td><td data-l="Altura total">3.15 m</td><td data-l="Peldaños">8 + tarima</td><td data-l="Base">0.85 × 2.10 m</td><td data-l="Peso">75 kg</td><td data-l="Capacidad">200 kg</td><td data-l="Precio desde" class="price-cell">Desde $24,254.48<small>+ IVA</small></td><td data-l="Acción"><button class="btn btn-yellow btn-model" data-model="BFPR 2.25 ALUMINIO" data-altura="2.25 m">Cotizar este modelo →</button></td></tr>
-        <tr><td data-l="Modelo"><img class="thumb" src="img/foto-10m.jpg" alt="Foto real de la escalera BFPR 2.50 ALUMINIO" loading="lazy"><span class="code">BFPR 2.50 ALUMINIO</span></td><td data-l="Altura plataforma"><strong>2.50 m</strong></td><td data-l="Altura total">3.40 m</td><td data-l="Peldaños">9 + tarima</td><td data-l="Base">0.85 × 2.30 m</td><td data-l="Peso">85 kg</td><td data-l="Capacidad">200 kg</td><td data-l="Precio desde" class="price-cell">Desde $27,207.91<small>+ IVA</small></td><td data-l="Acción"><button class="btn btn-yellow btn-model" data-model="BFPR 2.50 ALUMINIO" data-altura="2.50 m">Cotizar este modelo →</button></td></tr>
-        <tr><td data-l="Modelo"><img class="thumb" src="img/foto-11m.jpg" alt="Foto real de la escalera BFPR 3.25 ALUMINIO" loading="lazy"><span class="code">BFPR 3.25 ALUMINIO</span></td><td data-l="Altura plataforma"><strong>3.25 m</strong></td><td data-l="Altura total">4.15 m</td><td data-l="Peldaños">12 + tarima</td><td data-l="Base">0.85 × 2.75 m</td><td data-l="Peso">110 kg</td><td data-l="Capacidad">200 kg</td><td data-l="Precio desde" class="price-cell">Desde $33,953.51<small>+ IVA</small></td><td data-l="Acción"><button class="btn btn-yellow btn-model" data-model="BFPR 3.25 ALUMINIO" data-altura="3.25 m">Cotizar este modelo →</button></td></tr>
-        <tr><td data-l="Modelo"><img class="thumb" src="img/foto-12m.jpg" alt="Foto real de la escalera BFPR 3.60 ALUMINIO ESPECIAL" loading="lazy"><span class="code">BFPR 3.60 ALUMINIO</span><span class="esp">Especial</span></td><td data-l="Altura plataforma"><strong>3.60 m libre</strong></td><td data-l="Altura total">4.50 m</td><td data-l="Peldaños">13 + tarima</td><td data-l="Base">1.20 × 3.90 m</td><td data-l="Peso">225 kg</td><td data-l="Capacidad">200 kg</td><td data-l="Precio desde" class="price-cell">A cotizar</td><td data-l="Acción"><button class="btn btn-yellow btn-model" data-model="BFPR 3.60 ALUMINIO ESPECIAL" data-altura="3.60 m libre (especial)">Cotizar este modelo →</button></td></tr>
-        <tr><td data-l="Modelo"><img class="thumb" src="img/foto-13m.jpg" alt="Foto real de la escalera BFPR 4.00 ALUMINIO" loading="lazy"><span class="code">BFPR 4.00 ALUMINIO</span></td><td data-l="Altura plataforma"><strong>4.00 m</strong></td><td data-l="Altura total">4.90 m</td><td data-l="Peldaños">15 + tarima</td><td data-l="Base">1.10 × 3.20 m</td><td data-l="Peso">170 kg</td><td data-l="Capacidad">200 kg</td><td data-l="Precio desde" class="price-cell">Desde $40,548.66<small>+ IVA</small></td><td data-l="Acción"><button class="btn btn-yellow btn-model" data-model="BFPR 4.00 ALUMINIO" data-altura="4.00 m">Cotizar este modelo →</button></td></tr>
-      </tbody>
-    </table>
+    <div class="modelos-grid"><div class="modelo-card"><div class="mc-head"><b>BFPR 1.00</b><span>$13,475.00 + IVA</span></div><div class="mc-specs"><div><i>Plataforma</i><b>1.00 m</b></div><div><i>Altura total</i><b>1.90 m</b></div><div><i>Peldaños</i><b>3 + tarima</b></div><div><i>Base</i><b>0.80 × 1.20 m</b></div><div><i>Peso</i><b>60 kg</b></div><div><i>Capacidad</i><b>200 kg</b></div></div><a class="mc-link" href="#" data-open-model="100">Ver ficha →</a></div><div class="modelo-card"><div class="mc-head"><b>BFPR 1.25</b><span>$15,917.85 + IVA</span></div><div class="mc-specs"><div><i>Plataforma</i><b>1.25 m</b></div><div><i>Altura total</i><b>2.15 m</b></div><div><i>Peldaños</i><b>4 + tarima</b></div><div><i>Base</i><b>0.80 × 1.30 m</b></div><div><i>Peso</i><b>65 kg</b></div><div><i>Capacidad</i><b>200 kg</b></div></div><a class="mc-link" href="#" data-open-model="125">Ver ficha →</a></div><div class="modelo-card"><div class="mc-head"><b>BFPR 1.50</b><span>$18,051.75 + IVA</span></div><div class="mc-specs"><div><i>Plataforma</i><b>1.50 m</b></div><div><i>Altura total</i><b>2.40 m</b></div><div><i>Peldaños</i><b>5 + tarima</b></div><div><i>Base</i><b>0.80 × 1.40 m</b></div><div><i>Peso</i><b>70 kg</b></div><div><i>Capacidad</i><b>200 kg</b></div></div><a class="mc-link" href="#" data-open-model="150">Ver ficha →</a></div><div class="modelo-card"><div class="mc-head"><b>BFPR 2.00</b><span>$21,987.54 + IVA</span></div><div class="mc-specs"><div><i>Plataforma</i><b>2.00 m</b></div><div><i>Altura total</i><b>2.90 m</b></div><div><i>Peldaños</i><b>7 + tarima</b></div><div><i>Base</i><b>0.80 × 1.50 m</b></div><div><i>Peso</i><b>70 kg</b></div><div><i>Capacidad</i><b>200 kg</b></div></div><a class="mc-link" href="#" data-open-model="200">Ver ficha →</a></div><div class="modelo-card"><div class="mc-head"><b>BFPR 2.25</b><span>$24,254.48 + IVA</span></div><div class="mc-specs"><div><i>Plataforma</i><b>2.25 m</b></div><div><i>Altura total</i><b>3.15 m</b></div><div><i>Peldaños</i><b>8 + tarima</b></div><div><i>Base</i><b>0.85 × 2.10 m</b></div><div><i>Peso</i><b>75 kg</b></div><div><i>Capacidad</i><b>200 kg</b></div></div><a class="mc-link" href="#" data-open-model="225">Ver ficha →</a></div><div class="modelo-card"><div class="mc-head"><b>BFPR 2.50</b><span>$27,207.91 + IVA</span></div><div class="mc-specs"><div><i>Plataforma</i><b>2.50 m</b></div><div><i>Altura total</i><b>3.40 m</b></div><div><i>Peldaños</i><b>9 + tarima</b></div><div><i>Base</i><b>0.85 × 2.30 m</b></div><div><i>Peso</i><b>85 kg</b></div><div><i>Capacidad</i><b>200 kg</b></div></div><a class="mc-link" href="#" data-open-model="250">Ver ficha →</a></div><div class="modelo-card"><div class="mc-head"><b>BFPR 3.25</b><span>$33,953.51 + IVA</span></div><div class="mc-specs"><div><i>Plataforma</i><b>3.25 m</b></div><div><i>Altura total</i><b>4.15 m</b></div><div><i>Peldaños</i><b>12 + tarima</b></div><div><i>Base</i><b>0.85 × 2.75 m</b></div><div><i>Peso</i><b>110 kg</b></div><div><i>Capacidad</i><b>200 kg</b></div></div><a class="mc-link" href="#" data-open-model="325">Ver ficha →</a></div><div class="modelo-card"><div class="mc-head"><b>BFPR 3.60 Esp.</b><span>A cotizar</span></div><div class="mc-specs"><div><i>Plataforma</i><b>3.60 m</b></div><div><i>Altura total</i><b>4.50 m</b></div><div><i>Peldaños</i><b>13 + tarima</b></div><div><i>Base</i><b>1.20 × 3.90 m</b></div><div><i>Peso</i><b>225 kg</b></div><div><i>Capacidad</i><b>200 kg</b></div></div><a class="mc-link" href="#" data-open-model="360">Ver ficha →</a></div><div class="modelo-card"><div class="mc-head"><b>BFPR 4.00</b><span>$40,548.66 + IVA</span></div><div class="mc-specs"><div><i>Plataforma</i><b>4.00 m</b></div><div><i>Altura total</i><b>4.90 m</b></div><div><i>Peldaños</i><b>15 + tarima</b></div><div><i>Base</i><b>1.10 × 3.20 m</b></div><div><i>Peso</i><b>170 kg</b></div><div><i>Capacidad</i><b>200 kg</b></div></div><a class="mc-link" href="#" data-open-model="400">Ver ficha →</a></div></div>
   </div>
   
 
@@ -491,6 +519,17 @@ body{font-size:15px}
     <a class="btn btn-ghost" href="index.html#contacto">Contacto y ubicación</a></p>
   </div>
 </div></section>
+<div style="background:var(--surface-yellow,#fff8d6);border-top:1.5px solid #f0d24a;border-bottom:1.5px solid #f0d24a">
+  <div class="wrap" style="padding:20px 0">
+    <b style="font-size:1.15rem">¿Tienes dudas? Empieza por aquí:</b>
+    <div class="guias-cards">
+      <a class="guia-card gc-gray" href="preguntas-frecuentes.html"><span class="gc-t">Preguntas frecuentes</span><span class="gc-s">Medidas, precios, envíos y garantía</span><span class="gc-a">→</span></a>
+      <a class="guia-card gc-yellow" href="escalera-tipo-avion.html"><span class="gc-t">Guía: escalera tipo avión</span><span class="gc-s">Qué es, cómo se mide y cuánto cuesta</span><span class="gc-a">→</span></a>
+      <a class="guia-card gc-dark" href="escaleras-industriales.html"><span class="gc-t">Guía: escaleras industriales</span><span class="gc-s">Tipos, usos y cómo elegir la tuya</span><span class="gc-a">→</span></a>
+    </div>
+  </div>
+</div>
+
 <footer><div class="wrap">
   <span><strong>ESCALERAS SOLANO</strong> · Fabricantes de escaleras para uso comercial e industrial · +55 años</span>
   <span>Av. Andrés Molina Enríquez 907, Iztapalapa, CDMX · 55 2890 6207 · WhatsApp 55 1511 6648 · Horario 9:00–18:00 · Envíos a todo México · Instagram <a href="https://www.instagram.com/escaleras_solano" target="_blank" rel="noopener" style="font-weight:700;color:var(--ink)">@escaleras_solano</a></span>
