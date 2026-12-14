@@ -96,24 +96,6 @@ nav.main a:not(.btn):hover{background:var(--surface-yellow);border-color:var(--y
 .hero-collage span{position:absolute;left:8px;bottom:8px;background:rgba(20,20,20,.85);color:#fff;font-weight:700;font-size:.78rem;padding:4px 10px;border-radius:999px}
 .hero-grid{grid-template-columns:1fr}
 .v360-btn{margin-top:10px}
-.ficha-cmp{border-collapse:separate;border-spacing:0;width:100%;table-layout:fixed}
-.ficha-cmp th:nth-child(1){width:25%}
-.ficha-cmp th:nth-child(2),.ficha-cmp th:nth-child(3){width:37.5%}
-.ficha-cmp thead th{background:#1d1f1c;color:#fff;padding:13px 16px;font-size:.95rem;text-align:left;border:none}
-.ficha-cmp td{padding:12px 16px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
-.ficha-cmp tbody tr:last-child td{border-bottom:none}
-.ficha-cmp tbody td:first-child{font-weight:700}
-.ficha-cmp tbody tr:nth-child(even) td{background:#f7f7f2}
-@media(max-width:640px){
-.ficha-cmp{display:table}
-.ficha-cmp thead{display:table-header-group;position:static;width:auto;height:auto;overflow:visible;clip:auto}
-.ficha-cmp tbody{display:table-row-group}
-.ficha-cmp tr{display:table-row;padding:0;border-top:none}
-.ficha-cmp th,.ficha-cmp td{display:table-cell}
-.ficha-cmp td::before{content:none;display:none}
-.ficha-cmp thead th{padding:10px;font-size:.85rem}
-.ficha-cmp td{padding:9px 10px;font-size:.84rem;border-bottom:1px solid var(--line)}
-}
 .hero-badge{position:static;background:#ffffff;color:var(--ink);padding:16px 18px;border-top:1px solid var(--line)}
 .hero-badge b{display:block;font-size:1.02rem;line-height:1.3} .hero-badge span{font-size:.95rem;color:var(--muted);line-height:1.45;display:block;margin-top:3px}
 @media(max-width:860px){ .hero-grid{grid-template-columns:1fr;gap:24px;padding:32px 0 36px} .hero-copy{padding:0} .hero-stats{grid-template-columns:repeat(2,1fr)} }
@@ -316,6 +298,27 @@ footer strong{color:var(--ink)}
 .v360-cap span{color:var(--muted);font-size:.95rem}
 .v360-single{max-width:400px;margin:26px auto 0}
 @media(max-width:640px){.v360-grid{gap:12px}.v360-cap{padding:10px 12px 12px}.v360-cap b{font-size:.98rem}.v360-cap span{font-size:.88rem}}
+
+.table-wrap table.ficha-cmp{border-collapse:separate;border-spacing:0;width:100%;table-layout:fixed}
+.table-wrap table.ficha-cmp th:nth-child(1){width:27%}
+.table-wrap table.ficha-cmp th:nth-child(2),.table-wrap table.ficha-cmp th:nth-child(3){width:36.5%}
+.table-wrap table.ficha-cmp thead th{background:#1d1f1c;color:#fff;padding:13px 16px;font-size:.95rem;text-align:left;border:none;white-space:normal;overflow-wrap:anywhere}
+.table-wrap table.ficha-cmp thead th+th{border-left:1px solid rgba(255,255,255,.18)}
+.table-wrap table.ficha-cmp td{padding:12px 16px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+.table-wrap table.ficha-cmp td+td{border-left:1px solid var(--line)}
+.table-wrap table.ficha-cmp tbody tr:last-child td{border-bottom:none}
+.table-wrap table.ficha-cmp tbody td:first-child{font-weight:700}
+.table-wrap table.ficha-cmp tbody tr:nth-child(even) td{background:#eef0e9}
+@media(max-width:640px){
+.table-wrap table.ficha-cmp{display:table}
+.table-wrap table.ficha-cmp thead{display:table-header-group;position:static;width:auto;height:auto;overflow:visible;clip:auto}
+.table-wrap table.ficha-cmp tbody{display:table-row-group}
+.table-wrap table.ficha-cmp tr{display:table-row;padding:0;border-top:none}
+.table-wrap table.ficha-cmp th,.table-wrap table.ficha-cmp td{display:table-cell}
+.table-wrap table.ficha-cmp td::before{content:none;display:none}
+.table-wrap table.ficha-cmp thead th{padding:9px 8px;font-size:.78rem;letter-spacing:0}
+.table-wrap table.ficha-cmp td{padding:9px;font-size:.84rem;border-bottom:1px solid var(--line)}
+}
 </style>
 <link rel="canonical" href="https://solanoescaleras.com/">
 <meta property="og:type" content="website">
