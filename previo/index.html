@@ -723,7 +723,7 @@ var state = { tipo:null, altura:null, uso:null, step:1 };
 var stepsData = [
   null,
   { label:"Paso 1 de 2 · ¿Qué tipo de escalera?", key:"tipo", choices:[
-    {v:"Plataforma de aluminio BFPR", d:"9 modelos de 1.00 a 4.00 m · 200 kg · aluminio anodizado 6063-T5"},
+    {v:"Plataforma de aluminio BFPR", d:"Se fabrica de 0.75 a 5.50 m · 200 kg · aluminio anodizado 6063-T5"},
     {v:"Plataforma de acero BFPR", d:"0.75 a 5.50 m · acero al carbón · plataforma 60 × 60 cm · freno a tu elección: en rueda o de pedal"},
     {v:"No lo sé, necesito asesoría", d:"Te recomendamos según tu altura y tu uso"}
   ]},
@@ -812,7 +812,7 @@ function updateHeight(){
   if(v<=4){ var nb=nearestBfpr(v); var nbTxt=nb.toFixed(2); var esp = nb===3.6 ? " ESPECIAL" : "";
     rec="<strong>Recomendación:</strong> Para "+v.toFixed(2)+" m, el modelo BFPR de aluminio más cercano es el <strong>BFPR "+nbTxt+" ALUMINIO"+esp+"</strong> (200 kg). Si es para CEDIS de alto tráfico, compara también con Acero BFPR. <a href='aluminio.html'><strong>Ver su ficha ↓</strong></a>";
   }
-  else rec="<strong>Recomendación:</strong> Para "+v.toFixed(2)+" m necesitas la <strong>Acero BFPR</strong> (llega hasta 5.50 m, acero al carbón, plataforma de 60 × 60 cm). La línea BFPR de aluminio llega hasta 4.00 m. Cotízala con esa altura exacta.";
+  else rec="<strong>Recomendación:</strong> Para "+v.toFixed(2)+" m se fabrica en <strong>aluminio reforzado</strong> y en <strong>acero BFPR</strong>: ambas líneas llegan hasta 5.50 m de plataforma. Cotízala con esa altura exacta y comparamos las dos opciones.";
   document.getElementById('recBox').innerHTML=rec;
 }
 range.addEventListener('input', updateHeight); updateHeight(); renderStep();
