@@ -89,6 +89,12 @@ nav.main a:not(.btn):hover{background:var(--surface-yellow);border-color:var(--y
 .stat span{font-size:.88rem;color:var(--muted);line-height:1.35;display:block;margin-top:4px;font-weight:600}
 .hero-media{position:relative;border-radius:24px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:var(--surface2)}
 .hero-media img{display:block;width:100%;height:auto}
+.hero-collage{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:#f7f7f4}
+.hero-collage a{position:relative;display:block;background:#f7f7f4}
+.hero-collage img{display:block;width:100%;aspect-ratio:4/5;object-fit:contain}
+.hero-collage span{position:absolute;left:8px;bottom:8px;background:rgba(20,20,20,.85);color:#fff;font-weight:700;font-size:.78rem;padding:4px 10px;border-radius:999px}
+.hero-grid{grid-template-columns:1fr}
+.v360-btn{margin-top:10px}
 .hero-badge{position:static;background:#ffffff;color:var(--ink);padding:16px 18px;border-top:1px solid var(--line)}
 .hero-badge b{display:block;font-size:1.02rem;line-height:1.3} .hero-badge span{font-size:.95rem;color:var(--muted);line-height:1.45;display:block;margin-top:3px}
 @media(max-width:860px){ .hero-grid{grid-template-columns:1fr;gap:24px;padding:32px 0 36px} .hero-copy{padding:0} .hero-stats{grid-template-columns:repeat(2,1fr)} }
@@ -291,6 +297,27 @@ footer strong{color:var(--ink)}
 .v360-cap span{color:var(--muted);font-size:.95rem}
 .v360-single{max-width:400px;margin:26px auto 0}
 @media(max-width:640px){.v360-grid{gap:12px}.v360-cap{padding:10px 12px 12px}.v360-cap b{font-size:.98rem}.v360-cap span{font-size:.88rem}}
+
+.table-wrap table.ficha-cmp{border-collapse:separate;border-spacing:0;width:100%;table-layout:fixed}
+.table-wrap table.ficha-cmp th:nth-child(1){width:30%}
+.table-wrap table.ficha-cmp th:nth-child(2),.table-wrap table.ficha-cmp th:nth-child(3){width:35%}
+.table-wrap table.ficha-cmp thead th{background:#1d1f1c;color:#fff;padding:13px 16px;font-size:.95rem;text-align:center;border:none;white-space:normal;overflow-wrap:normal}
+.table-wrap table.ficha-cmp thead th+th{border-left:1px solid rgba(255,255,255,.18)}
+.table-wrap table.ficha-cmp td{padding:12px 16px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+.table-wrap table.ficha-cmp td+td{border-left:1px solid var(--line)}
+.table-wrap table.ficha-cmp tbody tr:last-child td{border-bottom:none}
+.table-wrap table.ficha-cmp tbody td:first-child{font-weight:700}
+.table-wrap table.ficha-cmp tbody tr:nth-child(even) td{background:#eef0e9}
+@media(max-width:640px){
+.table-wrap table.ficha-cmp{display:table}
+.table-wrap table.ficha-cmp thead{display:table-header-group;position:static;width:auto;height:auto;overflow:visible;clip:auto}
+.table-wrap table.ficha-cmp tbody{display:table-row-group}
+.table-wrap table.ficha-cmp tr{display:table-row;padding:0;border-top:none}
+.table-wrap table.ficha-cmp th,.table-wrap table.ficha-cmp td{display:table-cell}
+.table-wrap table.ficha-cmp td::before{content:none;display:none}
+.table-wrap table.ficha-cmp thead th{padding:9px 6px;font-size:.72rem;letter-spacing:0}
+.table-wrap table.ficha-cmp td{padding:9px;font-size:.84rem;border-bottom:1px solid var(--line)}
+}
 </style>
 <link rel="canonical" href="https://solanoescaleras.com/">
 <meta property="og:type" content="website">
@@ -304,78 +331,6 @@ footer strong{color:var(--ink)}
 <meta name="twitter:image" content="https://solanoescaleras.com/img/og-solano.jpg">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"LocalBusiness","name":"Escaleras Solano","url":"https://solanoescaleras.com/","logo":"https://solanoescaleras.com/img/logo-solano.jpg","email":"ventas@solanoescaleras.com","telephone":"+52-55-2890-6207","address":{"@type":"PostalAddress","streetAddress":"Av. Andrés Molina Enríquez 907, Col. San Andrés Tetepilco","postalCode":"09440","addressLocality":"Iztapalapa","addressRegion":"Ciudad de México","addressCountry":"MX"},"openingHours":"Mo-Fr 09:00-18:00","sameAs":["https://www.instagram.com/escaleras_solano"]}
-</script>
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "FAQPage",
- "mainEntity": [
-  {
-   "@type": "Question",
-   "name": "¿Cómo sé qué altura de escalera necesito?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Mide hasta dónde debe llegar la mano de la persona que va a trabajar: esa es la altura a alcanzar. Réstale 1.70 m (la altura aproximada de una persona) y obtienes la altura de plataforma que necesitas. Ejemplo: para alcanzar 4.20 m necesitas una plataforma de 2.50 m. En esta página tienes una calculadora que te dice el modelo exacto."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "¿Cuánto peso soportan las escaleras?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Todas nuestras escaleras con plataforma soportan 200 kg, tanto las de aluminio como las de acero."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "¿Qué diferencia hay entre aluminio y acero?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "El aluminio es más ligero, no se oxida y lo mueve una sola persona; es ideal si la escalera se desplaza todo el día. El acero es el de batalla para alto tráfico, llega hasta 5.50 m de plataforma y en alturas grandes cuesta menos. Ambos soportan 200 kg."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "¿La escalera de acero puede llevar freno de pedal?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Sí. La escalera de acero se puede fabricar con el freno a tu elección: freno total en las ruedas delanteras o freno de pedal, en cualquier altura."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "¿Hacen envíos a todo México?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Sí, enviamos a todo México. Puedes recoger en nuestra fábrica en Iztapalapa, CDMX, o te cotizamos el flete por separado al cotizar tu escalera."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "¿Qué garantía tienen las escaleras?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "6 meses contra defectos de fabricación, en todas las líneas."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "¿Venden escaleras de tijera o de extensión?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "No. Fabricamos escaleras con plataforma (tipo avión) de aluminio y acero, y escaleras de fabricación especial a la medida."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "¿Cuánto tardan en fabricar mi escalera?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Depende del modelo y de la carga del taller. Al cotizarte te confirmamos el tiempo exacto de fabricación antes de que des el anticipo."
-   }
-  }
- ]
-}
 </script>
 
 <style>
@@ -471,39 +426,29 @@ h1{font-size:clamp(1.6rem,2.9vw,2.3rem)}
 <!-- HERO -->
 <section class="hero" style="padding:0"><div class="wrap"><div class="hero-grid">
   <div class="hero-copy">
-    <span class="eyebrow">Fabricantes directos en la CDMX · No intermediarios<br><span class="envios">Envíos a todo México</span></span>
+    <span class="eyebrow" style="text-align:center">Fabricantes directos en la CDMX · No intermediarios<br><span class="envios" style="display:block;text-align:center">+55 años de experiencia · Envíos a todo México</span></span>
     <h1><span class="h1l">Las escaleras de tu almacén</span><br><em class="h1l">Hechas para durar</em></h1>
     <p class="lead">Fabricamos escaleras con plataforma de aluminio y acero para almacenes, CEDIS, comercio e industria. Tú nos dices la altura y el uso — nosotros te cotizamos el modelo correcto, sin vueltas.</p>
     <div class="hero-ctas">
       <a class="btn btn-wa" href="https://wa.me/525515116648?text=Hola%2C%20quiero%20cotizar%20una%20escalera." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true" style="flex:none"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Cotiza vía WhatsApp</a>
       <a class="btn btn-outline" href="#modelos">Ver modelos ↓</a>
     </div>
-    <div class="hero-stats">
-      <div class="stat"><b>55+</b><span>años de experiencia</span></div>
-      <div class="stat"><b>0.75–5.50 m</b><span>altura de plataforma en acero BFPR</span></div>
-      <div class="stat"><b>60 × 60</b><span>cm de plataforma en toda la línea de acero</span></div>
-      <div class="stat"><b>CDMX</b><span>fábrica en Iztapalapa</span></div>
-    </div>
-  </div>
-  <div class="hero-media">
-    <img src="img/foto-21m.jpg" width="847" height="1000" alt="Escalera de plataforma de acero de Solano en una bodega">
-    <div class="hero-badge"><b>¿No sabes qué altura necesitas?</b><span>Usa la calculadora de abajo: te decimos el modelo recomendado antes de cotizar.</span></div>
   </div>
 </div></div></section>
 
 <!-- VIDEOS 360 -->
 <section style="padding-top:44px;padding-bottom:0"><div class="wrap">
-  <div class="kicker">Videos 360°</div>
+  <div class="kicker">Escaleras tipo avión</div>
   <h2>Te presentamos nuestros modelos</h2>
-  <p class="sub">Nuestras dos líneas con plataforma, en video de giro completo: aluminio ligero y acero de batalla.</p>
+  <p class="sub">Nuestras dos líneas con plataforma, en video de giro completo: aluminio reforzado y acero de batalla.</p>
   <div class="v360-grid">
     <div class="v360-card">
       <video src="video/giro-aluminio.mp4" poster="video/giro-aluminio.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Video 360 de escalera con plataforma de aluminio"></video>
-      <div class="v360-cap"><b>Aluminio</b><span>La línea ligera, que no se oxida. </span><a href="aluminio.html">Ver modelos de aluminio →</a></div>
+      <div class="v360-cap"><b>Aluminio</b><span>La línea reforzada, que no se oxida.</span><a class="btn btn-yellow v360-btn" href="aluminio.html">Ver modelos de aluminio →</a></div>
     </div>
     <div class="v360-card">
       <video src="video/giro-acero.mp4" poster="video/giro-acero.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Video 360 de escalera con plataforma de acero"></video>
-      <div class="v360-cap"><b>Acero</b><span>La línea de batalla para alto tráfico. </span><a href="acero.html">Ver modelos de acero →</a></div>
+      <div class="v360-cap"><b>Acero</b><span>La línea de batalla para alto tráfico.</span><a class="btn btn-yellow v360-btn" href="acero.html">Ver modelos de acero →</a></div>
     </div>
   </div>
 </div></section>
@@ -519,15 +464,9 @@ h1{font-size:clamp(1.6rem,2.9vw,2.3rem)}
     <article class="card">
       <img src="img/foto-03m.jpg" alt="Escalera móvil BFPR 2.00 de aluminio con plataforma, barandales y ruedas rojas — foto real" style="object-fit:contain;background:#f7f7f4">
       <div class="card-body">
-        <span class="tag">La más ligera · Fichas BFPR</span>
+        <span class="tag">Aluminio reforzado · Fichas BFPR</span>
         <h3>Plataforma de aluminio BFPR</h3>
-        <p>Para almacenes y comercios que mueven la escalera todo el día. Ligera, no se oxida y se desplaza con una sola persona. Con ficha técnica y fotos reales por modelo: mírala en tres vistas y cotiza el modelo exacto.</p>
-        <ul class="specs">
-          <li><span>Altura plataforma</span><b>1.00 a 4.00 m</b></li>
-          <li><span>Modelos</span><b>9 fichas BFPR</b></li>
-          <li><span>Capacidad</span><b>200 kg en todos</b></li>
-          <li><span>Material</span><b>Aluminio anodizado 6063-T5</b></li>
-        </ul>
+        <p>Para almacenes y comercios que mueven la escalera todo el día. Reforzada, no se oxida y se desplaza con una sola persona. Con ficha técnica y fotos reales por modelo: mírala en tres vistas y cotiza el modelo exacto.</p>
         <p class="price-desde">Desde <b>$13,475.00</b> + IVA<span>Modelo BFPR 1.00 m · Precio sujeto a cambio sin previo aviso</span></p>
         <a class="btn btn-ghost" href="aluminio.html" style="margin-bottom:10px">Ver modelos ↓</a>
         <button class="btn btn-ghost" data-quote="Aluminio">Cotizar aluminio →</button>
@@ -540,13 +479,6 @@ h1{font-size:clamp(1.6rem,2.9vw,2.3rem)}
         <span class="tag">La más pedida</span>
         <h3>Plataforma de acero BFPR</h3>
         <p>La de batalla para CEDIS y almacenes de alto tráfico. Todas se fabrican igual — acero al carbón, plataforma de 60 × 60 cm y peldaños antiderrapantes — y solo cambian la altura, el largo y el ancho de cada una. Ya con ficha técnica integrada por modelo.</p>
-        <ul class="specs">
-          <li><span>Altura plataforma</span><b>0.75 a 5.50 m</b></li>
-          <li><span>Material</span><b>Acero al carbón</b></li>
-          <li><span>Plataforma</span><b>60 × 60 cm antiderrapante</b></li>
-          <li><span>Capacidad</span><b>200 kg en toda la línea</b></li>
-          <li><span>Freno</span><b>A tu elección: en rueda o de pedal</b></li>
-        </ul>
         <p class="price-desde">Desde <b>$15,823.26</b> + IVA<span>Modelo de 1.25 m · Precio sujeto a cambio sin previo aviso</span></p>
         <a class="btn btn-ghost" href="acero.html" style="margin-bottom:10px">Ver modelos ↓</a>
         <button class="btn btn-yellow" data-quote="Acero BFPR">Cotizar acero BFPR →</button>
@@ -558,12 +490,6 @@ h1{font-size:clamp(1.6rem,2.9vw,2.3rem)}
         <span class="tag">A tu medida</span>
         <h3>Fabricación especial</h3>
         <p>¿Ningún modelo estándar le queda a tu operación? Fabricamos escaleras con plataforma en alturas y medidas especiales, según tu espacio y tu forma de trabajo. Como nuestro BFPR 3.60 Especial, con plataforma amplia de 0.80 × 1.00 m.</p>
-        <ul class="specs">
-          <li><span>Altura</span><b>A la medida</b></li>
-          <li><span>Base y plataforma</span><b>Según tu espacio</b></li>
-          <li><span>Fabricación</span><b>Propia, en CDMX</b></li>
-          <li><span>Garantía</span><b>6 meses</b></li>
-        </ul>
         <p class="price-desde">Precio <b>a cotizar</b><span>Según tu proyecto · Precio sujeto a cambio sin previo aviso</span></p>
         <a class="btn btn-ghost" href="especiales.html" style="margin-bottom:10px">Ver fabricación especial →</a>
         <a class="btn btn-yellow" href="https://wa.me/525515116648?text=Hola%2C%20quiero%20cotizar%20una%20escalera%20de%20fabricaci%C3%B3n%20especial." target="_blank" rel="noopener">Cotizar mi proyecto →</a>
@@ -610,13 +536,13 @@ h1{font-size:clamp(1.6rem,2.9vw,2.3rem)}
 
   <!-- FICHA EN TEXTO -->
   <div class="table-wrap" role="region" aria-label="Ficha técnica en texto">
-    <table>
-      <thead><tr><th>Característica</th><th>Aluminio</th><th>Acero BFPR</th></tr></thead>
+    <table class="ficha-cmp">
+      <thead><tr><th>Característica</th><th>Escalera tipo avión<br>aluminio</th><th>Escalera tipo avión<br>acero</th></tr></thead>
       <tbody>
-        <tr><td data-l="Característica">Altura de plataforma</td><td data-l="Aluminio"><strong>1.00 a 4.00 m</strong> · 9 modelos BFPR + 3.60 m especial</td><td data-l="Acero BFPR"><strong>0.75 a 5.50 m</strong></td></tr>
+        <tr><td data-l="Característica">Altura de plataforma</td><td data-l="Aluminio"><strong>0.75 a 5.50 m</strong> · 20 modelos BFPR + 3.60 m especial</td><td data-l="Acero BFPR"><strong>0.75 a 5.50 m</strong></td></tr>
         <tr><td data-l="Característica">Capacidad de carga</td><td data-l="Aluminio"><strong>200 kg</strong> en todos los modelos BFPR</td><td data-l="Acero BFPR"><strong>200 kg</strong> en toda la línea</td></tr>
-        <tr><td data-l="Característica">Material / ficha</td><td data-l="Aluminio">Aluminio anodizado 6063-T5 · <a href="aluminio.html"><strong>Ver modelos ↑</strong></a></td><td data-l="Acero BFPR">Acero al carbón · <a href="acero.html"><strong>Ver modelos ↑</strong></a></td></tr>
-        <tr><td data-l="Característica">Movilidad</td><td data-l="Aluminio">Ruedas · muy ligera</td><td data-l="Acero BFPR">Ruedas · móvil</td></tr>
+        <tr><td data-l="Característica">Material / ficha</td><td data-l="Aluminio">Aluminio anodizado 6063-T5 · <a href="aluminio.html"><strong>Ver modelos ↑</strong></a></td><td data-l="Acero BFPR">Acero al carbón calibre 14 · <a href="acero.html"><strong>Ver modelos ↑</strong></a></td></tr>
+        <tr><td data-l="Característica">Sistema de frenos</td><td data-l="Aluminio">Freno total en ruedas o freno de resorte</td><td data-l="Acero BFPR">Freno de resorte, freno total en ruedas y freno de pedal</td></tr>
         <tr><td data-l="Característica">Mejor para</td><td data-l="Aluminio">Almacén y comercio con movimiento constante</td><td data-l="Acero BFPR">CEDIS, racks altos, alto tráfico y uso continuo en planta</td></tr>
         <tr><td data-l="Característica">Precio desde</td><td data-l="Aluminio"><strong>Desde $13,475.00 + IVA</strong> · modelo 1.00 m</td><td data-l="Acero BFPR"><strong>Desde $15,823.26 + IVA</strong> · modelo 1.25 m</td></tr>
         <tr><td data-l="Característica">Compra</td><td data-l="Aluminio" colspan="2">Directo de fábrica en Iztapalapa, CDMX · Cotización por modelo y altura</td></tr>
@@ -706,13 +632,6 @@ h1{font-size:clamp(1.6rem,2.9vw,2.3rem)}
 <!-- SEGURIDAD + A LA MEDIDA -->
 
 <section class="safety"><div class="wrap">
-  <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px 26px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 22px">
-    <b style="font-size:1.02rem">Seguridad y comodidad:</b>
-    <span>✓ Plataforma diamante antideslizante</span>
-    <span>✓ Pasamanos en ambos lados</span>
-    <span>✓ Peldaños anchos antideslizantes</span>
-    <span>✓ Ruedas de poliuretano con freno</span>
-  </div>
 
   <div class="custom-band">
     <div class="cb-copy">
@@ -734,51 +653,22 @@ h1{font-size:clamp(1.6rem,2.9vw,2.3rem)}
     <div class="step"><b>4</b><h3>La recibes</h3><p>Coordinamos contigo la entrega o recolección. Enviamos a todo México.</p></div>
   </div>
 
-  <div style="margin-top:44px">
-    <h2 style="font-size:2rem">Preguntas frecuentes</h2>
-    <details><summary>¿Fabrican a una altura especial?</summary><p>Sí, somos fabricantes. En la línea de acero BFPR trabajamos plataformas de 0.75 m a 5.50 m. Cuéntanos la altura de tu rack o de tu área de trabajo y te recomendamos la medida exacta.</p></details>
-    <details><summary>¿Los precios ya incluyen IVA y envío?</summary><p>No. Los precios «desde» de esta página son el importe, <strong>más IVA</strong>, y están sujetos a cambio sin previo aviso. El envío y las medidas especiales se cotizan aparte: al cotizar te confirmamos el precio vigente y el total de tu modelo exacto, por escrito.</p></details>
-    <details><summary>¿Hacen envíos a todo México?</summary><p>Sí, enviamos a todo México. El costo y el tiempo dependen del modelo y del destino, y te los confirmamos por escrito junto con tu cotización, sin sorpresas. Nuestro horario de atención es de lunes a viernes, de 9:00 a 18:00 h.</p></details>
-    <details><summary>¿Aluminio o acero, cuál me conviene?</summary><p>Aluminio si la mueves constantemente y quieres ligereza. Acero BFPR si es para CEDIS, racks altos y tráfico pesado: acero al carbón, plataforma de 60 × 60 cm y freno a tu elección — también es la línea para uso continuo en planta o mantenimiento.</p></details>
-    <details><summary>¿Pueden fabricar una escalera para un proyecto o una medida especial?</summary><p>Sí. Como somos fabricantes directos, podemos trabajar a la medida de tu proyecto: en acero BFPR fabricamos plataformas de 0.75 m a 5.50 m. Cuéntanos la altura que necesitas, el uso que le vas a dar y qué tan seguido se va a mover, y te recomendamos material, altura y capacidad antes de cotizar.</p></details>
-    <details><summary>¿Qué traen para trabajar seguro sobre la plataforma?</summary><p>Plataforma amplia para trabajar con las dos manos libres, barandales de apoyo al subir, bajar y trabajar, peldaños antiderrapantes y ruedas para desplazar la escalera sin cargarla. En el cotizador dinos la altura, y te confirmamos el modelo que mejor se ajusta a ese trabajo.</p></details>
-    <details><summary>¿Qué modelos BFPR de aluminio hay y cuánto cargan?</summary><p>Son 9 modelos, todos de 200 kg: 1.00 m (3 peldaños + tarima, 60 kg), 1.25 m (4 + tarima, 65 kg), 1.50 m (5 + tarima, 70 kg), 2.00 m (7 + tarima, 70 kg), 2.25 m (8 + tarima, 75 kg), 2.50 m (9 + tarima, 85 kg), 3.25 m (12 + tarima, 110 kg), 3.60 m especial de plataforma libre (13 + tarima, 225 kg) y 4.00 m (15 + tarima, 170 kg). La tabla completa con altura total, base y peso está en la sección <a href="aluminio.html">Fichas BFPR</a>.</p></details>
-    <details><summary>¿Qué garantía tienen las escaleras?</summary><p>6 meses contra defectos de fabricación, en todas nuestras líneas. Las BFPR están diseñadas bajo los lineamientos OSHA 1910.23 y ANSI A14.3-2018.</p></details>
-    <details><summary>¿Las escaleras de acero son todas del mismo material?</summary><p>Sí. Según sus fichas técnicas, toda la línea se fabrica en acero al carbón con la misma construcción: plataforma de 60 × 60 cm de lámina antiderrapante cal. 14, peldaños de 13.5 cm, pasamanos de Ø25 mm en ambos lados, ruedas de poliuretano rojo de Ø101.6 mm y pintura alquidálica anticorrosiva gris. Lo que cambia de un modelo a otro son solo las medidas: altura de plataforma, altura total, largo y ancho de la base, peso y número de peldaños. La ficha completa está en la sección <a href="acero.html">Fichas de acero</a>.</p></details>
-    <details><summary>¿Puedo elegir el tipo de freno en la escalera de acero?</summary><p>Sí: son los mismos modelos y el freno se hace a tu elección — freno manual en las ruedas delanteras giratorias o freno de pedal. El freno de pedal está disponible en todas las alturas; en la ficha del modelo 1.75 m viene especificado así. Dinos cuál prefieres al cotizar.</p></details>
-    <details><summary>¿Cuánto cargan las escaleras de acero?</summary><p>200 kg en toda la línea de acero, en todos los modelos, de 0.75 m a 5.50 m.</p></details>
-  </div>
+  
 </div></section>
 
 <!-- CONTACTO -->
 
 
-<section id="preguntas" style="padding-top:0">
-  <div class="wrap">
-    <p class="kicker">Resolvemos tus dudas</p>
-    <h2>Preguntas frecuentes</h2>
-    <div style="background:var(--surface-yellow);border:1.5px solid #f0d24a;border-radius:16px;padding:18px 20px;margin:22px 0 8px">
-      <b>¿Buscas una escalera tipo avión?</b> Es el mismo tipo de escalera que fabricamos: con plataforma, ruedas y barandales. Lee la <a href="escalera-tipo-avion.html" style="font-weight:800;text-decoration:underline">guía completa con medidas y precios</a>.
-    </div>
-    <div class="faq-grid">
-      <div class="faq-item"><h3>¿Cómo sé qué altura de escalera necesito?</h3><p>Mide hasta dónde debe llegar la mano de la persona que va a trabajar: esa es la altura a alcanzar. Réstale 1.70 m (la altura aproximada de una persona) y obtienes la altura de plataforma que necesitas. Ejemplo: para alcanzar 4.20 m necesitas una plataforma de 2.50 m. En esta página tienes una calculadora que te dice el modelo exacto.</p></div>
-      <div class="faq-item"><h3>¿Cuánto peso soportan las escaleras?</h3><p>Todas nuestras escaleras con plataforma soportan 200 kg, tanto las de aluminio como las de acero.</p></div>
-      <div class="faq-item"><h3>¿Qué diferencia hay entre aluminio y acero?</h3><p>El aluminio es más ligero, no se oxida y lo mueve una sola persona; es ideal si la escalera se desplaza todo el día. El acero es el de batalla para alto tráfico, llega hasta 5.50 m de plataforma y en alturas grandes cuesta menos. Ambos soportan 200 kg.</p></div>
-      <div class="faq-item"><h3>¿La escalera de acero puede llevar freno de pedal?</h3><p>Sí. La escalera de acero se puede fabricar con el freno a tu elección: freno total en las ruedas delanteras o freno de pedal, en cualquier altura.</p></div>
-      <div class="faq-item"><h3>¿Hacen envíos a todo México?</h3><p>Sí, enviamos a todo México. Puedes recoger en nuestra fábrica en Iztapalapa, CDMX, o te cotizamos el flete por separado al cotizar tu escalera.</p></div>
-      <div class="faq-item"><h3>¿Qué garantía tienen las escaleras?</h3><p>6 meses contra defectos de fabricación, en todas las líneas.</p></div>
-      <div class="faq-item"><h3>¿Venden escaleras de tijera o de extensión?</h3><p>No. Fabricamos escaleras con plataforma (tipo avión) de aluminio y acero, y escaleras de fabricación especial a la medida.</p></div>
-      <div class="faq-item"><h3>¿Cuánto tardan en fabricar mi escalera?</h3><p>Depende del modelo y de la carga del taller. Al cotizarte te confirmamos el tiempo exacto de fabricación antes de que des el anticipo.</p></div>
-    </div>
+
+
+<div style="background:var(--surface-yellow);border-top:1.5px solid #f0d24a;border-bottom:1.5px solid #f0d24a">
+  <div class="wrap" style="display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;padding:16px 0">
+    <b>¿Tienes dudas?</b>
+    <a href="preguntas-frecuentes.html" style="font-weight:800;text-decoration:underline">Preguntas frecuentes</a>
+    <a href="escalera-tipo-avion.html" style="font-weight:800;text-decoration:underline">Guía: escalera tipo avión</a>
+    <a href="escaleras-industriales.html" style="font-weight:800;text-decoration:underline">Guía: escaleras industriales</a>
   </div>
-  <style>
-  .faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px 28px;margin-top:20px}
-  @media(max-width:760px){.faq-grid{grid-template-columns:1fr}}
-  .faq-item{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px}
-  .faq-item h3{margin:0 0 8px;font-size:1.12rem;line-height:1.3}
-  .faq-item p{margin:0;color:var(--muted);line-height:1.6}
-  </style>
-</section>
+</div>
 
 <section id="contacto" style="background:var(--bg-soft);border-top:1px solid var(--line)"><div class="wrap">
   <div class="kicker">Contacto directo</div><h2>Visítanos o llámanos</h2>
@@ -832,7 +722,7 @@ var state = { tipo:null, altura:null, uso:null, step:1 };
 var stepsData = [
   null,
   { label:"Paso 1 de 2 · ¿Qué tipo de escalera?", key:"tipo", choices:[
-    {v:"Plataforma de aluminio BFPR", d:"9 modelos de 1.00 a 4.00 m · 200 kg · aluminio anodizado 6063-T5"},
+    {v:"Plataforma de aluminio BFPR", d:"Se fabrica de 0.75 a 5.50 m · 200 kg · aluminio anodizado 6063-T5"},
     {v:"Plataforma de acero BFPR", d:"0.75 a 5.50 m · acero al carbón · plataforma 60 × 60 cm · freno a tu elección: en rueda o de pedal"},
     {v:"No lo sé, necesito asesoría", d:"Te recomendamos según tu altura y tu uso"}
   ]},
@@ -921,7 +811,7 @@ function updateHeight(){
   if(v<=4){ var nb=nearestBfpr(v); var nbTxt=nb.toFixed(2); var esp = nb===3.6 ? " ESPECIAL" : "";
     rec="<strong>Recomendación:</strong> Para "+v.toFixed(2)+" m, el modelo BFPR de aluminio más cercano es el <strong>BFPR "+nbTxt+" ALUMINIO"+esp+"</strong> (200 kg). Si es para CEDIS de alto tráfico, compara también con Acero BFPR. <a href='aluminio.html'><strong>Ver su ficha ↓</strong></a>";
   }
-  else rec="<strong>Recomendación:</strong> Para "+v.toFixed(2)+" m necesitas la <strong>Acero BFPR</strong> (llega hasta 5.50 m, acero al carbón, plataforma de 60 × 60 cm). La línea BFPR de aluminio llega hasta 4.00 m. Cotízala con esa altura exacta.";
+  else rec="<strong>Recomendación:</strong> Para "+v.toFixed(2)+" m se fabrica en <strong>aluminio reforzado</strong> y en <strong>acero BFPR</strong>: ambas líneas llegan hasta 5.50 m de plataforma. Cotízala con esa altura exacta y comparamos las dos opciones.";
   document.getElementById('recBox').innerHTML=rec;
 }
 range.addEventListener('input', updateHeight); updateHeight(); renderStep();
