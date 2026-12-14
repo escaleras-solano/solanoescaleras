@@ -575,6 +575,8 @@ function closeModelAcero(){
 document.querySelectorAll('[data-open-model-acero]').forEach(function(tile){
   tile.addEventListener('click',function(){ openModelAcero(tile.getAttribute('data-open-model-acero'),tile); });
 });
+/* Abrir la ficha si se llega con #modelo-aXXX desde la página de inicio */
+(function(){ var m=location.hash.match(/^#modelo-(a\d+)$/); if(m && MODELS_ACERO[m[1]]) openModelAcero(m[1],null); })();
 fichaModalAcero.querySelectorAll('[data-close-acero]').forEach(function(el){ el.addEventListener('click',closeModelAcero); });
 document.addEventListener('keydown',function(e){ if(e.key==='Escape' && !fichaModalAcero.hidden) closeModelAcero(); });
 document.getElementById('modalQuoteAcero').addEventListener('click',function(){ lastTileAcero=null; closeModelAcero(); });

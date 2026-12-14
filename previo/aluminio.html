@@ -580,6 +580,8 @@ function closeModel(){
 document.querySelectorAll('[data-open-model]').forEach(function(tile){
   tile.addEventListener('click',function(){ openModel(tile.getAttribute('data-open-model'),tile); });
 });
+/* Abrir la ficha si se llega con #modelo-XXX desde la página de inicio */
+(function(){ var m=location.hash.match(/^#modelo-(\d+)$/); if(m && MODELS[m[1]]) openModel(m[1],null); })();
 fichaModal.querySelectorAll('[data-close]').forEach(function(el){ el.addEventListener('click',closeModel); });
 document.addEventListener('keydown',function(e){ if(e.key==='Escape' && !fichaModal.hidden) closeModel(); });
 document.getElementById('modalQuote').addEventListener('click',function(){ lastTile=null; closeModel(); });
