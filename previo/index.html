@@ -96,6 +96,24 @@ nav.main a:not(.btn):hover{background:var(--surface-yellow);border-color:var(--y
 .hero-collage span{position:absolute;left:8px;bottom:8px;background:rgba(20,20,20,.85);color:#fff;font-weight:700;font-size:.78rem;padding:4px 10px;border-radius:999px}
 .hero-grid{grid-template-columns:1fr}
 .v360-btn{margin-top:10px}
+.ficha-cmp{border-collapse:separate;border-spacing:0;width:100%;table-layout:fixed}
+.ficha-cmp th:nth-child(1){width:25%}
+.ficha-cmp th:nth-child(2),.ficha-cmp th:nth-child(3){width:37.5%}
+.ficha-cmp thead th{background:#1d1f1c;color:#fff;padding:13px 16px;font-size:.95rem;text-align:left;border:none}
+.ficha-cmp td{padding:12px 16px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+.ficha-cmp tbody tr:last-child td{border-bottom:none}
+.ficha-cmp tbody td:first-child{font-weight:700}
+.ficha-cmp tbody tr:nth-child(even) td{background:#f7f7f2}
+@media(max-width:640px){
+.ficha-cmp{display:table}
+.ficha-cmp thead{display:table-header-group;position:static;width:auto;height:auto;overflow:visible;clip:auto}
+.ficha-cmp tbody{display:table-row-group}
+.ficha-cmp tr{display:table-row;padding:0;border-top:none}
+.ficha-cmp th,.ficha-cmp td{display:table-cell}
+.ficha-cmp td::before{content:none;display:none}
+.ficha-cmp thead th{padding:10px;font-size:.85rem}
+.ficha-cmp td{padding:9px 10px;font-size:.84rem;border-bottom:1px solid var(--line)}
+}
 .hero-badge{position:static;background:#ffffff;color:var(--ink);padding:16px 18px;border-top:1px solid var(--line)}
 .hero-badge b{display:block;font-size:1.02rem;line-height:1.3} .hero-badge span{font-size:.95rem;color:var(--muted);line-height:1.45;display:block;margin-top:3px}
 @media(max-width:860px){ .hero-grid{grid-template-columns:1fr;gap:24px;padding:32px 0 36px} .hero-copy{padding:0} .hero-stats{grid-template-columns:repeat(2,1fr)} }
@@ -516,13 +534,13 @@ h1{font-size:clamp(1.6rem,2.9vw,2.3rem)}
 
   <!-- FICHA EN TEXTO -->
   <div class="table-wrap" role="region" aria-label="Ficha técnica en texto">
-    <table>
+    <table class="ficha-cmp">
       <thead><tr><th>Característica</th><th>Aluminio</th><th>Acero BFPR</th></tr></thead>
       <tbody>
         <tr><td data-l="Característica">Altura de plataforma</td><td data-l="Aluminio"><strong>1.00 a 4.00 m</strong> · 9 modelos BFPR + 3.60 m especial</td><td data-l="Acero BFPR"><strong>0.75 a 5.50 m</strong></td></tr>
         <tr><td data-l="Característica">Capacidad de carga</td><td data-l="Aluminio"><strong>200 kg</strong> en todos los modelos BFPR</td><td data-l="Acero BFPR"><strong>200 kg</strong> en toda la línea</td></tr>
         <tr><td data-l="Característica">Material / ficha</td><td data-l="Aluminio">Aluminio anodizado 6063-T5 · <a href="aluminio.html"><strong>Ver modelos ↑</strong></a></td><td data-l="Acero BFPR">Acero al carbón · <a href="acero.html"><strong>Ver modelos ↑</strong></a></td></tr>
-        <tr><td data-l="Característica">Movilidad</td><td data-l="Aluminio">Ruedas · muy ligera</td><td data-l="Acero BFPR">Ruedas · móvil</td></tr>
+        <tr><td data-l="Característica">Movilidad</td><td data-l="Aluminio">Ruedas · la mueve una sola persona</td><td data-l="Acero BFPR">Ruedas · móvil</td></tr>
         <tr><td data-l="Característica">Mejor para</td><td data-l="Aluminio">Almacén y comercio con movimiento constante</td><td data-l="Acero BFPR">CEDIS, racks altos, alto tráfico y uso continuo en planta</td></tr>
         <tr><td data-l="Característica">Precio desde</td><td data-l="Aluminio"><strong>Desde $13,475.00 + IVA</strong> · modelo 1.00 m</td><td data-l="Acero BFPR"><strong>Desde $15,823.26 + IVA</strong> · modelo 1.25 m</td></tr>
         <tr><td data-l="Característica">Compra</td><td data-l="Aluminio" colspan="2">Directo de fábrica en Iztapalapa, CDMX · Cotización por modelo y altura</td></tr>
