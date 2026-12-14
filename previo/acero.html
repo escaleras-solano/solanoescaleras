@@ -302,6 +302,15 @@ footer strong{color:var(--ink)}
 .gc-gray{background:#eceee9}
 .gc-yellow{background:var(--yellow)}
 .gc-dark{background:var(--ink);color:#fff}
+
+.frenos-grid{display:grid;grid-template-columns:1fr;gap:14px;margin-top:18px}
+@media(min-width:760px){.frenos-grid{grid-template-columns:repeat(3,1fr)}}
+.freno-card{background:#fff;border:1px solid #e3e3da;border-radius:14px;overflow:hidden;text-align:left}
+.freno-card img{width:100%;height:190px;object-fit:contain;background:#f7f7f4;display:block}
+.freno-card .fc-body{padding:14px 16px 16px}
+.freno-card h3{margin:0 0 6px;font-size:1.12rem}
+.freno-card p{margin:0;color:#555;font-size:.96rem;line-height:1.45}
+.freno-card .fc-tag{display:inline-block;margin-top:10px;background:#f5c500;color:#141414;font-weight:700;font-size:.78rem;padding:3px 10px;border-radius:20px}
 </style>
 <link rel="canonical" href="https://solanoescaleras.com/acero.html">
 <meta property="og:type" content="website">
@@ -498,6 +507,31 @@ body{font-size:15px}
     <p style="margin-top:12px"><a class="btn btn-yellow" href="index.html#cotizador">Ir al cotizador →</a>
     <a class="btn btn-ghost" href="tel:+525528906207">Llamar 55 2890 6207</a>
     <a class="btn btn-ghost" href="index.html#contacto">Contacto y ubicación</a></p>
+  </div>
+</div></section>
+
+<section style="padding-top:8px"><div class="wrap">
+  <h2>Sistemas de freno</h2>
+  <p>Al cotizar, eliges el sistema que más te convenga. Cada escalera de acero se fabrica con el freno a tu elección, en todas las alturas.</p>
+  <div class="frenos-grid">
+    <div class="freno-card">
+      <img src="https://solanoescaleras.com/img/freno-total-m.jpg" alt="Rueda con freno total">
+      <div class="fc-body"><h3>Freno total en ruedas</h3>
+      <p>Palanca en las ruedas delanteras que bloquea el rodado y el giro: la escalera queda totalmente fija.</p>
+      <span class="fc-tag">Aluminio y acero</span></div>
+    </div>
+    <div class="freno-card">
+      <img src="https://solanoescaleras.com/img/freno-pedal-m.jpg" alt="Mecanismo de freno de pedal">
+      <div class="fc-body"><h3>Freno de pedal</h3>
+      <p>Pedal central: lo pisas y la escalera se asienta sobre sus topes; lo levantas y rueda libre.</p>
+      <span class="fc-tag">Solo acero</span></div>
+    </div>
+    <div class="freno-card">
+      <img src="https://solanoescaleras.com/img/freno-resorte-m.jpg" alt="Rueda con freno de resorte">
+      <div class="fc-body"><h3>Freno de resorte</h3>
+      <p>Al subirte, tu peso vence el resorte y la escalera se apoya en los topes; sin peso, se mueve libre.</p>
+      <span class="fc-tag">Aluminio y acero</span></div>
+    </div>
   </div>
 </div></section>
 <div style="background:var(--surface-yellow,#fff8d6);border-top:1.5px solid #f0d24a;border-bottom:1.5px solid #f0d24a">
