@@ -485,7 +485,7 @@ h1{font-size:clamp(1.6rem,2.9vw,2.3rem)}
 <section id="modelos"><div class="wrap">
   <div class="kicker">Nuestras líneas</div>
   <h2>Elige por material y por trabajo</h2>
-  <p class="sub">Tres caminos, un mismo objetivo: que tu equipo suba seguro, trabaje cómodo en la plataforma y mueva la escalera sin esfuerzo. Todas nuestras escaleras son de tipo industrial y se cotizan según altura y uso.</p>
+  <p class="sub">Tres caminos, un mismo objetivo: que tu equipo suba seguro, trabaje cómodo en la plataforma y mueva la escalera sin esfuerzo. Todas nuestras <a href="escaleras-con-plataforma.html" style="font-weight:700;text-decoration:underline">escaleras con plataforma</a> son de tipo industrial y se cotizan según altura y uso.</p>
 
   <div class="cards">
     <article class="card">
@@ -821,6 +821,7 @@ function renderStep(){
 }
 function quoteText(){
   var lines=["Hola, quiero cotizar una escalera con plataforma:","• Tipo: "+state.tipo,"• Altura de plataforma: "+state.altura];
+  if(state.uso) lines.push("• Uso: "+state.uso);
   var n=document.getElementById('fName').value.trim(), co=document.getElementById('fCompany').value.trim();
   if(n) lines.push("• Nombre: "+n); if(co) lines.push("• Empresa: "+co);
   lines.push("¿Me pueden enviar precio y tiempo de fabricación? Gracias.");

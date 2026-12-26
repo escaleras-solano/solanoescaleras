@@ -553,6 +553,7 @@ body{font-size:15px}
           <p class="ficha-norms">Diseño y fabricación tomando como referencia los criterios de seguridad de <strong>OSHA 1910.23</strong> y <strong>ANSI A14.7</strong>, la norma de escaleras móviles con plataforma. <strong>Garantía de 6 meses</strong> contra defectos de fabricación. Fabricadas en México.</p>
         </div>
         <button class="btn btn-yellow btn-model" id="modalQuoteAcero" data-model="" data-altura="" data-linea="acero">Cotizar este modelo →</button>
+        <a class="btn btn-wa btn-model" id="modalWaAcero" href="https://wa.me/525515116648" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true" style="flex:none"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Cotizar por WhatsApp</a>
       </div>
     </div>
   </div>
@@ -654,6 +655,29 @@ body{font-size:15px}
 </div></section>
 
 <section><div class="wrap">
+  <div class="kicker">Elige según tu uso</div>
+  <h2>¿Cuál te conviene?</h2>
+  <p class="sub">No todas las escaleras trabajan igual. Según cómo la vas a usar, esta es la línea que te conviene. Si quieres comparar todos los tipos antes de elegir, revisa la guía de <a href="escaleras-con-plataforma.html" style="font-weight:700;text-decoration:underline">escaleras con plataforma</a>.</p>
+  <style>
+  .conviene-wrap{border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:22px;background:#fff}
+  .conviene-tabla{width:100%;border-collapse:collapse}
+  .conviene-tabla td{text-align:left;padding:14px 16px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.55}
+  .conviene-tabla tr:last-child td{border-bottom:none}
+  .conviene-tabla td.uso{font-weight:800;width:32%;background:#f7f7f2}
+  .conviene-tabla td p{margin:0;color:var(--muted)}
+  .conviene-tabla td b{color:var(--ink)}
+  .conviene-tabla td a{font-weight:800;color:#6b5500}
+  @media(max-width:640px){.conviene-tabla td.uso{width:38%}.conviene-tabla td{padding:12px}}
+  </style>
+  <div class="conviene-wrap"><table class="conviene-tabla">
+    <tr><td class="uso">Alto tráfico / uso rudo continuo</td><td><p><b>Acero</b> — la línea de esta página: el de batalla para trabajo continuo, con el freno a tu elección: total en ruedas en todas las alturas, de resorte hasta 2.00 m o de pedal hasta 3.50 m. Plataforma de 0.75 a 5.50 m, capacidad de 200 kg.</p></td></tr>
+    <tr><td class="uso">Se mueve todo el día entre racks</td><td><p><b>Aluminio reforzado</b>: pesa menos, no se oxida y lo mueve una sola persona. <a href="aluminio.html">Ver la línea de aluminio →</a></p></td></tr>
+    <tr><td class="uso">Pasillo estrecho</td><td><p><b>Línea de pasillos estrechos</b> (angosta): plataforma de 0.75 a 3.00 m, con freno total en ruedas, de resorte o de pedal. <a href="escaleras-pasillos-estrechos.html">Ver la línea de pasillos estrechos →</a></p></td></tr>
+    <tr><td class="uso">Altura mayor a 3.50 m</td><td><p><b>Acero con freno total en ruedas</b>: es el sistema que va en todas las alturas (el de pedal llega hasta 3.50 m y el de resorte hasta 2.00 m). La línea de acero llega a 5.50 m de plataforma.</p></td></tr>
+  </table></div>
+</div></section>
+
+<section><div class="wrap">
   <div class="kicker">Preguntas frecuentes</div>
   <h2>Preguntas frecuentes de la línea de acero</h2>
     <div class="faq-grid">
@@ -716,6 +740,8 @@ function openModelAcero(key,tile){
   document.getElementById('modalSpecsAcero').textContent=m.specs;
   var q=document.getElementById('modalQuoteAcero');
   q.setAttribute('data-model',m.model); q.setAttribute('data-altura',m.altura);
+  var altNumAcero=(m.altura.match(/[\d.]+/)||[''])[0];
+  document.getElementById('modalWaAcero').href='https://wa.me/525515116648?text='+encodeURIComponent('Hola, quiero cotizar la escalera BFPR de acero de '+altNumAcero+' m de plataforma.');
   var dl=document.getElementById('modalFichaAcero'); dl.innerHTML='';
   (FICHA_ACERO[key]||[]).forEach(function(r){
     var row=document.createElement('div'); row.className='frow';
