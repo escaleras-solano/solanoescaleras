@@ -467,7 +467,7 @@ h1{font-size:clamp(1.6rem,2.9vw,2.3rem)}
     <p class="kicker">Los modelos</p>
     <h2>Dos formas de resolver el mismo pasillo</h2>
     <div style="max-width:400px;margin:22px auto 4px">
-      <video src="https://solanoescaleras.com/video/giro-angosta.mp4" poster="https://solanoescaleras.com/video/giro-angosta.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Video de giro completo de la escalera angosta con ruedas de resorte" style="width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:#fff;border-radius:18px;box-shadow:0 2px 10px rgba(0,0,0,.10)"></video>
+      <video data-src="https://solanoescaleras.com/video/giro-angosta.mp4" poster="https://solanoescaleras.com/video/giro-angosta.jpg" muted loop playsinline preload="none" aria-label="Video de giro completo de la escalera angosta con ruedas de resorte" style="width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:#fff;border-radius:18px;box-shadow:0 2px 10px rgba(0,0,0,.10)"></video>
       <p style="text-align:center;color:var(--muted);font-size:.92rem;margin-top:8px">Giro completo de la angosta con ruedas de resorte (1.02 m).</p>
     </div>
     <div class="cards">
@@ -543,5 +543,31 @@ h1{font-size:clamp(1.6rem,2.9vw,2.3rem)}
   <a class="btn btn-yellow" href="index.html#cotizador">Cotiza tu escalera</a>
   <a class="btn btn-ig" href="https://www.instagram.com/escaleras_solano/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="flex:none"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.4" fill="currentColor" stroke="none"/></svg>Galería en Instagram</a>
 </nav>
+
+<script>
+// Videos de giro: cargan solo cuando su seccion se acerca a la pantalla
+(function () {
+  var videos = document.querySelectorAll('video[data-src]');
+  if (!videos.length) return;
+  function cargar(v) {
+    if (!v.dataset.src) return;
+    v.src = v.dataset.src;
+    v.removeAttribute('data-src');
+    v.load();
+    var p = v.play();
+    if (p && p.catch) p.catch(function () {});
+  }
+  if ('IntersectionObserver' in window) {
+    var obs = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { cargar(e.target); obs.unobserve(e.target); }
+      });
+    }, { rootMargin: '300px' });
+    videos.forEach(function (v) { obs.observe(v); });
+  } else {
+    videos.forEach(cargar);
+  }
+})();
+</script>
 </body>
 </html>

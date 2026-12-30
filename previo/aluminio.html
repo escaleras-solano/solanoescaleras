@@ -468,7 +468,7 @@ body{font-size:15px}
   <div class="kicker">Video 360°</div>
   <h2>Así se ve nuestra escalera de aluminio</h2>
   <div class="v360-card v360-single">
-    <video src="https://solanoescaleras.com/video/giro-aluminio.mp4" poster="https://solanoescaleras.com/video/giro-aluminio.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Video 360 de escalera con plataforma de aluminio"></video>
+    <video data-src="https://solanoescaleras.com/video/giro-aluminio.mp4" poster="https://solanoescaleras.com/video/giro-aluminio.jpg" muted loop playsinline preload="none" aria-label="Video 360 de escalera con plataforma de aluminio"></video>
     <div class="v360-cap"><b>Escalera con plataforma de aluminio</b><span>Giro completo: plataforma, pasamanos en ambos lados y ruedas con freno.</span></div>
   </div>
 </div></section>
@@ -736,6 +736,32 @@ document.addEventListener('click', function(e){
     gtag('event', 'conversion', {'send_to': 'AW-847568524/49c1CL7R174dEIy9k5QD'});
   }
 });
+</script>
+
+<script>
+// Videos de giro: cargan solo cuando su seccion se acerca a la pantalla
+(function () {
+  var videos = document.querySelectorAll('video[data-src]');
+  if (!videos.length) return;
+  function cargar(v) {
+    if (!v.dataset.src) return;
+    v.src = v.dataset.src;
+    v.removeAttribute('data-src');
+    v.load();
+    var p = v.play();
+    if (p && p.catch) p.catch(function () {});
+  }
+  if ('IntersectionObserver' in window) {
+    var obs = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { cargar(e.target); obs.unobserve(e.target); }
+      });
+    }, { rootMargin: '300px' });
+    videos.forEach(function (v) { obs.observe(v); });
+  } else {
+    videos.forEach(cargar);
+  }
+})();
 </script>
 </body>
 </html>

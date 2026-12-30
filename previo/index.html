@@ -463,15 +463,15 @@ h1{font-size:clamp(1.6rem,2.9vw,2.3rem)}
   <p class="sub">Nuestras líneas con plataforma en video de giro completo, la angosta para pasillos estrechos y las fabricaciones especiales: todo en un solo mosaico.</p>
   <div class="v360-grid">
     <div class="v360-card">
-      <video src="https://solanoescaleras.com/video/giro-aluminio.mp4" poster="https://solanoescaleras.com/video/giro-aluminio.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Video 360 de escalera con plataforma de aluminio"></video>
+      <video data-src="https://solanoescaleras.com/video/giro-aluminio.mp4" poster="https://solanoescaleras.com/video/giro-aluminio.jpg" muted loop playsinline preload="none" aria-label="Video 360 de escalera con plataforma de aluminio"></video>
       <div class="v360-cap"><b>Escalera tipo avión en aluminio</b><span>La línea reforzada, que no se oxida.</span><a class="btn btn-yellow v360-btn" href="aluminio.html">Ver modelos de aluminio →</a></div>
     </div>
     <div class="v360-card">
-      <video src="https://solanoescaleras.com/video/giro-acero.mp4" poster="https://solanoescaleras.com/video/giro-acero.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Video 360 de escalera con plataforma de acero"></video>
+      <video data-src="https://solanoescaleras.com/video/giro-acero.mp4" poster="https://solanoescaleras.com/video/giro-acero.jpg" muted loop playsinline preload="none" aria-label="Video 360 de escalera con plataforma de acero"></video>
       <div class="v360-cap"><b>Escalera tipo avión en acero</b><span>La línea de batalla para alto tráfico.</span><a class="btn btn-yellow v360-btn" href="acero.html">Ver modelos de acero →</a></div>
     </div>
     <div class="v360-card">
-      <video src="https://solanoescaleras.com/video/giro-angosta.mp4" poster="https://solanoescaleras.com/video/giro-angosta.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Video de giro completo de la escalera angosta con ruedas de resorte"></video>
+      <video data-src="https://solanoescaleras.com/video/giro-angosta.mp4" poster="https://solanoescaleras.com/video/giro-angosta.jpg" muted loop playsinline preload="none" aria-label="Video de giro completo de la escalera angosta con ruedas de resorte"></video>
       <div class="v360-cap"><b>Pasillos estrechos</b><span>La angosta pequeña: 0.51 m de ancho, plataforma 1.02 m, ruedas con resorte que se asientan solas al subirte.</span><a class="btn btn-yellow v360-btn" href="escaleras-pasillos-estrechos.html">Ver la guía de pasillos estrechos →</a></div>
     </div>
     <div class="v360-card">
@@ -916,6 +916,32 @@ document.addEventListener('click', function(e){
   }
   MED.forEach(function(m){ var b=document.createElement('button'); b.type='button'; b.textContent=m[0]; b.setAttribute('aria-label','Modelo BFPR '+m[0]+' m'); b.addEventListener('click',function(){ sel(m[0]); }); btns.appendChild(b); });
   sel("2.00");
+})();
+</script>
+
+<script>
+// Videos de giro: cargan solo cuando su seccion se acerca a la pantalla
+(function () {
+  var videos = document.querySelectorAll('video[data-src]');
+  if (!videos.length) return;
+  function cargar(v) {
+    if (!v.dataset.src) return;
+    v.src = v.dataset.src;
+    v.removeAttribute('data-src');
+    v.load();
+    var p = v.play();
+    if (p && p.catch) p.catch(function () {});
+  }
+  if ('IntersectionObserver' in window) {
+    var obs = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { cargar(e.target); obs.unobserve(e.target); }
+      });
+    }, { rootMargin: '300px' });
+    videos.forEach(function (v) { obs.observe(v); });
+  } else {
+    videos.forEach(cargar);
+  }
 })();
 </script>
 </body>
