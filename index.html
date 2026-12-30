@@ -20,6 +20,7 @@
 <title>Escaleras Solano — Escaleras con plataforma para almacén e industria | CDMX</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B47b1z3bWuQ.woff2" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
 <style>
@@ -168,7 +169,7 @@ input[type=range]{width:100%;accent-color:var(--yellow-border);min-height:48px;c
 .height-read b{font-family:"Barlow Condensed";font-size:3.1rem;line-height:.9;color:var(--ink)}
 .height-read span{color:var(--muted);text-align:right;font-size:.95rem;line-height:1.45}
 .meter{height:12px;background:var(--surface2);border:1px solid var(--line);border-radius:999px;overflow:hidden}
-.meter i{display:block;height:100%;background:var(--yellow);width:20%;transition:width .2s}
+.meter i{display:block;height:100%;background:var(--yellow);width:100%;transform:scaleX(.2);transform-origin:left center;transition:transform .2s}
 .rec{background:var(--surface-yellow);color:#3d3200;border:1.5px solid #f0d24a;border-radius:14px;padding:16px;margin-top:16px;font-size:1rem;line-height:1.55}
 /* cotizador */
 .steps-dots{display:flex;gap:8px;margin-bottom:20px;align-items:center}
@@ -432,7 +433,7 @@ h1{font-size:clamp(1.6rem,2.9vw,2.3rem)}
 <body>
 <header class="site"><div class="wrap">
   <a class="logo" href="index.html" aria-label="Escaleras Solano">
-    <img class="logo-img" src="img/foto-01.jpg" alt="Logo de Escaleras Solano" width="54" height="54">
+    <img class="logo-img" src="img/foto-01.webp" alt="Logo de Escaleras Solano" width="54" height="54">
     <span><b>Escaleras Solano</b><span class="logo-sub">Aluminio · Acero</span></span>
   </a>
   <nav class="main" aria-label="Principal">
@@ -462,15 +463,15 @@ h1{font-size:clamp(1.6rem,2.9vw,2.3rem)}
   <p class="sub">Nuestras líneas con plataforma en video de giro completo, la angosta para pasillos estrechos y las fabricaciones especiales: todo en un solo mosaico.</p>
   <div class="v360-grid">
     <div class="v360-card">
-      <video data-src="video/giro-aluminio.mp4" poster="video/giro-aluminio.jpg" muted loop playsinline preload="none" aria-label="Video 360 de escalera con plataforma de aluminio"></video>
+      <video data-src="video/giro-aluminio.mp4" poster="video/giro-aluminio.webp" muted loop playsinline preload="none" aria-label="Video 360 de escalera con plataforma de aluminio"></video>
       <div class="v360-cap"><b>Escalera tipo avión en aluminio</b><span>La línea reforzada, que no se oxida.</span><a class="btn btn-yellow v360-btn" href="aluminio.html">Ver modelos de aluminio →</a></div>
     </div>
     <div class="v360-card">
-      <video data-src="video/giro-acero.mp4" poster="video/giro-acero.jpg" muted loop playsinline preload="none" aria-label="Video 360 de escalera con plataforma de acero"></video>
+      <video data-src="video/giro-acero.mp4" poster="video/giro-acero.webp" muted loop playsinline preload="none" aria-label="Video 360 de escalera con plataforma de acero"></video>
       <div class="v360-cap"><b>Escalera tipo avión en acero</b><span>La línea de batalla para alto tráfico.</span><a class="btn btn-yellow v360-btn" href="acero.html">Ver modelos de acero →</a></div>
     </div>
     <div class="v360-card">
-      <video data-src="video/giro-angosta.mp4" poster="video/giro-angosta.jpg" muted loop playsinline preload="none" aria-label="Video de giro completo de la escalera angosta con ruedas de resorte"></video>
+      <video data-src="video/giro-angosta.mp4" poster="video/giro-angosta.webp" muted loop playsinline preload="none" aria-label="Video de giro completo de la escalera angosta con ruedas de resorte"></video>
       <div class="v360-cap"><b>Pasillos estrechos</b><span>La angosta pequeña: 0.51 m de ancho, plataforma 1.02 m, ruedas con resorte que se asientan solas al subirte.</span><a class="btn btn-yellow v360-btn" href="escaleras-pasillos-estrechos.html">Ver la guía de pasillos estrechos →</a></div>
     </div>
     <div class="v360-card">
@@ -736,7 +737,7 @@ h1{font-size:clamp(1.6rem,2.9vw,2.3rem)}
       <p class="address"><strong>Escaleras Solano</strong><br>Av. Andrés Molina Enríquez 907<br>Col. San Andrés Tetepilco, Iztapalapa<br>Ciudad de México, C.P. 09440</p>
       <p style="margin-top:16px"><a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Av.+Andr%C3%A9s+Molina+Enr%C3%ADquez+907+San+Andr%C3%A9s+Tetepilco+Iztapalapa+CDMX" target="_blank" rel="noopener">Cómo llegar en Google Maps →</a></p>
       <iframe title="Mapa: Escaleras Solano, Av. Andrés Molina Enríquez 907, Iztapalapa, CDMX" src="https://www.google.com/maps?q=Av.%20Andr%C3%A9s%20Molina%20Enr%C3%ADquez%20907%2C%20Col.%20San%20Andr%C3%A9s%20Tetepilco%2C%20Iztapalapa%2C%20Ciudad%20de%20M%C3%A9xico%2C%20C.P.%2009440&z=16&output=embed" style="width:100%;height:300px;border:0;border-radius:14px;margin-top:14px" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
-      <img loading="lazy" src="img/foto-01.jpg" alt="Logo de Escaleras Solano" style="width:110px;height:110px;border-radius:16px;margin-top:18px;object-fit:cover;border:1px solid var(--line)">
+      <img loading="lazy" src="img/foto-01.webp" alt="Logo de Escaleras Solano" style="width:110px;height:110px;border-radius:16px;margin-top:18px;object-fit:cover;border:1px solid var(--line)">
       <img loading="lazy" src="img/foto-19m.webp" alt="Escalera de plataforma de acero de Solano en su taller" style="border-radius:14px;margin-top:14px;aspect-ratio:4/3;object-fit:contain;background:#f7f7f4;width:100%">
     </div>
     <div class="panel">
@@ -866,7 +867,7 @@ function updateHeight(){
   var v=parseFloat(range.value);
   document.getElementById('hVal').textContent=v.toFixed(2);
   document.getElementById('reachVal').textContent=(v+1.7).toFixed(2)+" m";
-  document.getElementById('meterFill').style.width=((v-0.75)/(5.5-0.75)*100)+"%";
+  document.getElementById('meterFill').style.transform="scaleX("+((v-0.75)/(5.5-0.75))+")";
   var rec;
   if(v<=4){ var nb=nearestBfpr(v); var nbTxt=nb.toFixed(2); var esp = nb===3.6 ? " ESPECIAL" : "";
     rec="<strong>Recomendación:</strong> Para "+v.toFixed(2)+" m, el modelo BFPR de aluminio más cercano es el <strong>BFPR "+nbTxt+" ALUMINIO"+esp+"</strong> (200 kg). Si es para CEDIS de alto tráfico, compara también con Acero BFPR. <a href='aluminio.html'><strong>Ver su ficha ↓</strong></a>";
